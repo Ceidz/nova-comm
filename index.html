@@ -1,0 +1,1445 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0c14">
+  <meta name="description" content="NOVA is a connected social platform for messaging, sharing, communities and discovery.">
+  <meta property="og:title" content="NOVA — Your world, connected"><meta property="og:description" content="One ecosystem. Every connection."><meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23101321'/%3E%3Ccircle cx='32' cy='32' r='12' fill='none' stroke='%23A18BFF' stroke-width='5'/%3E%3Ccircle cx='46' cy='20' r='5' fill='%236B9EFF'/%3E%3C/svg%3E">
+  <title>NOVA — Your world, connected</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+    :root{color-scheme:dark;--bg:#0b0c14;--panel:#11121d;--panel-2:#171827;--panel-3:#202137;--line:rgba(255,255,255,.075);--text:#f4f3fb;--muted:#9697ad;--soft:#c4c3d2;--accent:#9885ff;--accent-2:#7460ed;--accent-bg:rgba(152,133,255,.13);--green:#6dd9ae;--red:#ff8294;--shadow:0 24px 80px rgba(0,0,0,.32);--radius:20px}
+    [data-theme="light"]{color-scheme:light;--bg:#f4f5fa;--panel:#fff;--panel-2:#f8f8fc;--panel-3:#eeeff7;--line:rgba(28,25,54,.09);--text:#191827;--muted:#77788e;--soft:#515267;--accent:#705ce4;--accent-2:#5d49d2;--accent-bg:rgba(112,92,228,.1);--green:#16865f;--red:#d64d68;--shadow:0 24px 80px rgba(35,31,75,.12)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;min-height:100vh;transition:background .2s,color .2s}button,input,textarea{font:inherit}button{cursor:pointer}svg{width:20px;height:20px;display:block;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.app{min-height:100vh}.sidebar{position:fixed;inset:0 auto 0 0;width:252px;padding:28px 18px 20px;background:var(--panel);border-right:1px solid var(--line);display:flex;flex-direction:column;z-index:20}.brand{display:flex;align-items:center;gap:11px;padding:0 12px;margin-bottom:42px}.brand-mark{width:38px;height:38px;border-radius:13px;background:linear-gradient(145deg,#aa98ff,#6652d8);display:grid;place-items:center;color:white;box-shadow:0 8px 24px rgba(116,96,237,.28)}.brand-mark svg{width:22px;height:22px}.brand-name{font:800 21px Manrope,sans-serif;letter-spacing:2px}.brand-caption{font-size:9px;color:var(--muted);letter-spacing:1.5px;margin-top:1px}.nav-label{font-size:10px;letter-spacing:1.5px;color:var(--muted);font-weight:700;padding:0 13px;margin:0 0 12px}.nav-list{display:grid;gap:5px}.nav-item{border:0;background:transparent;color:var(--muted);display:flex;align-items:center;gap:14px;padding:12px 13px;border-radius:13px;text-align:left;font-size:13px;font-weight:600;transition:.18s}.nav-item:hover{background:var(--panel-2);color:var(--text)}.nav-item.active{background:var(--accent-bg);color:var(--accent)}.nav-item svg{width:19px;height:19px}.nav-count{margin-left:auto;font-size:10px;background:var(--panel-3);padding:3px 7px;border-radius:20px;color:var(--soft)}.sidebar-bottom{margin-top:auto}.sidebar-note{margin:0 4px 18px;padding:15px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,var(--panel-2),transparent)}.note-dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;margin-right:7px;box-shadow:0 0 12px var(--green)}.sidebar-note strong{font-size:11px}.sidebar-note p{font-size:10px;color:var(--muted);line-height:1.5;margin:8px 0 0}.user-mini{display:flex;align-items:center;gap:10px;padding:12px 9px;border-top:1px solid var(--line)}.avatar{width:37px;height:37px;flex:none;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:12px;color:#fff;background:linear-gradient(140deg,#a58cff,#5845bc)}.avatar.green{background:linear-gradient(140deg,#67c9b0,#237f80)}.avatar.orange{background:linear-gradient(140deg,#e7a878,#a95c55)}.avatar.blue{background:linear-gradient(140deg,#75a9df,#4d5ca9)}.user-mini-info{min-width:0;flex:1}.user-mini-info strong{font-size:12px;display:block}.user-mini-info span{font-size:10px;color:var(--muted)}.main{margin-left:252px;min-height:100vh;padding:0 42px 50px}.topbar{height:88px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:20px}.breadcrumb{font-size:12px;color:var(--muted)}.breadcrumb strong{color:var(--text);font-weight:600}.top-actions{display:flex;align-items:center;gap:10px}.search-wrap{position:relative}.search-wrap svg{position:absolute;left:13px;top:11px;width:17px;height:17px;color:var(--muted)}.search{width:230px;background:var(--panel);border:1px solid var(--line);outline:0;border-radius:12px;padding:10px 12px 10px 39px;color:var(--text);font-size:12px}.search:focus{border-color:var(--accent)}.icon-btn{width:39px;height:39px;border-radius:12px;background:var(--panel);border:1px solid var(--line);color:var(--soft);display:grid;place-items:center;position:relative}.icon-btn:hover{color:var(--accent);border-color:var(--accent)}.icon-btn svg{width:18px;height:18px}.notification-dot{position:absolute;width:7px;height:7px;border-radius:50%;background:var(--accent);right:8px;top:8px;border:1px solid var(--panel)}.page{max-width:1190px;margin:0 auto;padding-top:34px}.view{display:none;animation:appear .22s ease}.view.active{display:block}@keyframes appear{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}.eyebrow{font-size:10px;letter-spacing:1.8px;color:var(--accent);font-weight:700;text-transform:uppercase}.page-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:27px}.page-heading h1{font:700 clamp(25px,3vw,34px) Manrope,sans-serif;letter-spacing:-1.2px;margin:7px 0 6px}.page-heading p{font-size:12px;color:var(--muted);margin:0}.primary-btn,.secondary-btn{border:0;border-radius:12px;padding:11px 16px;font-size:12px;font-weight:700;display:inline-flex;align-items:center;gap:8px;justify-content:center;transition:.18s}.primary-btn{background:linear-gradient(135deg,#a18fff,#725de7);color:white;box-shadow:0 8px 22px rgba(116,96,237,.2)}.primary-btn:hover{transform:translateY(-1px);filter:brightness(1.08)}.primary-btn svg,.secondary-btn svg{width:16px;height:16px}.secondary-btn{background:var(--panel-2);border:1px solid var(--line);color:var(--soft)}.secondary-btn:hover{border-color:var(--accent);color:var(--accent)}.hero{position:relative;overflow:hidden;border:1px solid rgba(167,147,255,.17);border-radius:23px;padding:30px 32px;background:radial-gradient(ellipse at 85% 15%,rgba(131,105,244,.23),transparent 38%),linear-gradient(115deg,#17172a,#151526 65%,#1b1931);color:#f7f5ff;margin-bottom:24px;min-height:185px}.hero:after{content:"";position:absolute;width:230px;height:230px;border:1px solid rgba(185,170,255,.15);border-radius:50%;right:8%;top:-100px;box-shadow:0 0 0 28px rgba(180,160,255,.025),0 0 0 58px rgba(180,160,255,.02)}.hero-content{position:relative;z-index:1;max-width:580px}.hero .eyebrow{color:#b7a9ff}.hero h2{font:700 clamp(23px,3vw,31px) Manrope,sans-serif;letter-spacing:-1px;margin:10px 0 8px}.hero p{font-size:12px;color:#b9b7cf;line-height:1.7;margin:0 0 19px;max-width:480px}.hero .primary-btn{background:#a18fff;color:#17132d;box-shadow:none}.grid-main{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(250px,.85fr);gap:22px}.section-head{display:flex;align-items:center;justify-content:space-between;margin:0 0 14px}.section-head h3{font:700 14px Manrope,sans-serif;margin:0}.text-link{background:none;border:0;color:var(--accent);font-size:11px;font-weight:700;padding:5px}.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:19px}.composer{display:flex;gap:12px;align-items:center;margin-bottom:18px}.composer-input{flex:1;min-width:0;background:var(--panel-2);border:1px solid var(--line);border-radius:12px;color:var(--muted);text-align:left;padding:12px 14px;font-size:12px}.composer-input:hover{border-color:var(--accent)}.feed-card{margin-bottom:12px}.post-head{display:flex;align-items:center;gap:10px}.post-author{flex:1;min-width:0}.post-author strong{font-size:12px;display:block}.post-author span{font-size:10px;color:var(--muted)}.post-menu{border:0;background:transparent;color:var(--muted);padding:5px}.post-copy{font-size:12px;line-height:1.7;color:var(--soft);margin:15px 0}.post-image{height:145px;border-radius:13px;background:linear-gradient(120deg,#282044,#34365d 55%,#1e3b4c);display:flex;align-items:center;justify-content:center;color:#d4ccff;overflow:hidden;margin:12px 0}.post-image svg{width:38px;height:38px;opacity:.8}.post-actions{display:flex;gap:18px;border-top:1px solid var(--line);padding-top:13px}.post-action{border:0;background:none;color:var(--muted);display:flex;align-items:center;gap:6px;font-size:10px;padding:0}.post-action svg{width:16px;height:16px}.post-action:hover,.post-action.liked{color:var(--accent)}.side-stack{display:grid;gap:17px;align-content:start}.activity-row{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.activity-row:last-child{border:0;padding-bottom:0}.activity-copy{font-size:10px;line-height:1.5;color:var(--soft);flex:1}.activity-copy strong{color:var(--text)}.activity-copy span{display:block;color:var(--muted);font-size:9px;margin-top:2px}.circle-row{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.circle-row:last-child{border:0}.circle-icon{width:35px;height:35px;border-radius:11px;display:grid;place-items:center;background:var(--accent-bg);color:var(--accent)}.circle-icon svg{width:17px;height:17px}.circle-info{flex:1;min-width:0}.circle-info strong{font-size:11px;display:block}.circle-info span{font-size:9px;color:var(--muted)}.online-pill{font-size:9px;color:var(--green);background:rgba(109,217,174,.1);padding:5px 8px;border-radius:20px}.message-layout{display:grid;grid-template-columns:310px minmax(0,1fr);height:min(650px,calc(100vh - 165px));min-height:480px;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--panel)}.conversation-list{border-right:1px solid var(--line);padding:18px 13px;overflow:auto}.conversation-list h3{font:700 15px Manrope;margin:0 0 15px;padding:0 5px}.conversation-search{width:100%;border:1px solid var(--line);border-radius:10px;background:var(--panel-2);padding:10px;color:var(--text);font-size:11px;outline:0;margin-bottom:12px}.conversation{width:100%;display:flex;gap:10px;align-items:center;padding:11px 8px;border:0;background:transparent;border-radius:12px;text-align:left;color:var(--text)}.conversation:hover,.conversation.selected{background:var(--accent-bg)}.conversation .post-author span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}.conversation-time{font-size:9px;color:var(--muted);align-self:flex-start}.chat-panel{display:flex;flex-direction:column;min-width:0}.chat-top{height:68px;border-bottom:1px solid var(--line);display:flex;align-items:center;padding:0 19px;gap:10px}.chat-top .post-author{flex:1}.chat-body{padding:20px;flex:1;overflow:auto;display:flex;flex-direction:column;gap:12px}.chat-date{text-align:center;color:var(--muted);font-size:9px;margin:4px 0 8px}.bubble{max-width:72%;padding:11px 13px;border-radius:14px;font-size:11px;line-height:1.6;background:var(--panel-3);color:var(--soft);align-self:flex-start}.bubble.mine{align-self:flex-end;background:linear-gradient(135deg,#8976f0,#6b58d6);color:white;border-bottom-right-radius:4px}.bubble:not(.mine){border-bottom-left-radius:4px}.bubble-time{font-size:8px;opacity:.65;margin-top:5px;text-align:right}.chat-compose{padding:14px;border-top:1px solid var(--line);display:flex;gap:9px}.chat-compose input{flex:1;min-width:0;background:var(--panel-2);border:1px solid var(--line);border-radius:11px;padding:11px 13px;color:var(--text);outline:0;font-size:11px}.chat-compose input:focus{border-color:var(--accent)}.send-btn{width:40px;border:0;border-radius:11px;background:var(--accent-2);color:white;display:grid;place-items:center}.send-btn svg{width:17px;height:17px}.content-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.feature-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px;min-height:165px;display:flex;flex-direction:column;align-items:flex-start}.feature-card .circle-icon{width:42px;height:42px;border-radius:13px;margin-bottom:20px}.feature-card h3{font:700 13px Manrope;margin:0 0 6px}.feature-card p{font-size:10px;color:var(--muted);line-height:1.6;margin:0}.discover-search{display:flex;gap:10px;margin-bottom:20px}.discover-search input{flex:1;min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;color:var(--text);outline:0;font-size:12px}.profile-cover{height:170px;border-radius:20px;background:radial-gradient(circle at 80% 20%,rgba(183,163,255,.4),transparent 24%),linear-gradient(120deg,#272044,#25274a,#173344);border:1px solid var(--line)}.profile-card{margin-top:-45px;position:relative;padding:0 24px}.profile-avatar{width:88px;height:88px;border:5px solid var(--panel);font-size:22px}.profile-meta{display:flex;align-items:flex-end;justify-content:space-between;gap:15px}.profile-name{font:800 22px Manrope;margin:10px 0 3px}.profile-handle{font-size:11px;color:var(--muted)}.profile-bio{font-size:12px;color:var(--soft);line-height:1.6;margin:14px 0}.profile-stats{display:flex;gap:25px;border-top:1px solid var(--line);padding-top:15px}.profile-stats strong{font:700 15px Manrope;display:block}.profile-stats span{font-size:10px;color:var(--muted)}.settings-list{display:grid;gap:9px}.setting-row{display:flex;align-items:center;gap:13px;padding:15px;background:var(--panel);border:1px solid var(--line);border-radius:14px}.setting-row .circle-icon{flex:none}.setting-row div:nth-child(2){flex:1}.setting-row strong{font-size:12px;display:block}.setting-row span{font-size:10px;color:var(--muted)}.setting-row button{background:var(--panel-3);border:1px solid var(--line);color:var(--soft);border-radius:9px;padding:7px 10px;font-size:10px}.empty-state{padding:35px 20px;text-align:center;color:var(--muted);font-size:11px}.empty-state svg{margin:0 auto 12px;color:var(--accent);width:30px;height:30px}.modal-backdrop{position:fixed;inset:0;background:rgba(4,4,10,.68);backdrop-filter:blur(8px);z-index:50;display:none;align-items:center;justify-content:center;padding:18px}.modal-backdrop.open{display:flex}.modal{width:min(480px,100%);background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow)}.modal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:17px}.modal-head h3{font:700 17px Manrope;margin:0}.modal textarea{width:100%;height:130px;resize:vertical;border:1px solid var(--line);background:var(--panel-2);border-radius:12px;padding:13px;color:var(--text);outline:0;font-size:12px}.modal textarea:focus{border-color:var(--accent)}.modal-footer{display:flex;justify-content:flex-end;gap:9px;margin-top:13px}.mobile-nav{display:none}
+
+    .auth-backdrop{position:fixed;inset:0;z-index:80;background:var(--bg);display:none;align-items:center;justify-content:center;padding:22px;overflow:auto}
+    .auth-backdrop.visible{display:flex}
+    .auth-shell{width:min(440px,100%);padding:30px;background:var(--panel);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow)}
+    .auth-brand{display:flex;align-items:center;gap:10px;margin-bottom:28px}
+    .auth-title{font:800 25px Manrope,sans-serif;letter-spacing:-.8px;margin:0 0 7px}
+    .auth-subtitle{font-size:12px;color:var(--muted);line-height:1.6;margin:0 0 23px}
+    .auth-tabs{display:grid;grid-template-columns:1fr 1fr;gap:5px;padding:4px;background:var(--panel-2);border-radius:12px;margin-bottom:20px}
+    .auth-tab{border:0;border-radius:9px;padding:10px;background:transparent;color:var(--muted);font-size:11px;font-weight:700}
+    .auth-tab.active{background:var(--panel-3);color:var(--text)}
+    .auth-field{display:grid;gap:7px;margin-bottom:14px}
+    .auth-field label{font-size:10px;color:var(--soft);font-weight:700}
+    .auth-field input{width:100%;border:1px solid var(--line);border-radius:11px;background:var(--panel-2);padding:12px 13px;color:var(--text);font-size:12px;outline:0}
+    .auth-field input:focus{border-color:var(--accent)}
+    .auth-submit{width:100%;margin-top:5px}
+    .auth-message{font-size:11px;line-height:1.5;color:var(--muted);min-height:17px;margin:12px 0 0}
+    .auth-message.error{color:var(--red)}.auth-message.success{color:var(--green)}
+    .auth-foot{font-size:10px;color:var(--muted);line-height:1.6;text-align:center;margin:18px 0 0}
+    .auth-preview{border-top:1px solid var(--line);margin-top:20px;padding-top:17px;text-align:center}
+    .auth-preview p{font-size:10px;color:var(--muted);margin:0 0 10px}
+    .auth-hidden{display:none!important}
+    @media(max-width:480px){.auth-shell{padding:23px 19px}.auth-title{font-size:23px}}
+
+    @media(max-width:1050px){.sidebar{width:220px}.main{margin-left:220px;padding:0 25px 40px}.grid-main{grid-template-columns:minmax(0,1.4fr) minmax(220px,.8fr)}.search{width:185px}}
+    @media(max-width:760px){.sidebar{display:none}.main{margin:0;padding:0 16px 95px}.topbar{height:66px}.breadcrumb{font-size:11px}.search-wrap{display:none}.top-actions{gap:7px}.icon-btn{width:36px;height:36px}.page{padding-top:25px}.page-heading{align-items:flex-start;margin-bottom:20px}.page-heading h1{font-size:27px}.page-heading p{max-width:240px;line-height:1.5}.page-heading>.primary-btn{padding:10px 12px;font-size:10px}.hero{padding:24px 21px;min-height:180px}.hero:after{right:-100px}.hero h2{font-size:25px}.grid-main{grid-template-columns:1fr}.side-stack{grid-template-columns:1fr 1fr}.card{padding:15px}.content-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.feature-card{padding:14px;min-height:155px}.message-layout{grid-template-columns:1fr;height:calc(100dvh - 175px);min-height:470px}.conversation-list{display:none}.chat-panel{height:100%}.mobile-nav{position:fixed;display:flex;left:12px;right:12px;bottom:12px;height:65px;background:color-mix(in srgb,var(--panel) 91%,transparent);backdrop-filter:blur(20px);border:1px solid var(--line);border-radius:19px;z-index:30;align-items:center;justify-content:space-around;box-shadow:var(--shadow);padding:0 5px}.mobile-nav button{border:0;background:none;color:var(--muted);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-width:48px;height:54px;font-size:8px;font-weight:600}.mobile-nav button svg{width:19px;height:19px}.mobile-nav button.active{color:var(--accent)}.profile-card{padding:0 15px}.profile-cover{height:135px}.profile-avatar{width:76px;height:76px}.profile-name{font-size:19px}.profile-meta{align-items:center}.profile-stats{gap:18px}.side-stack .card{min-width:0}.activity-row{gap:7px}.activity-copy{font-size:9px}}
+    @media(max-width:430px){.side-stack{grid-template-columns:1fr}.content-grid{grid-template-columns:1fr 1fr}.feature-card p{font-size:9px}.page-heading>.primary-btn{font-size:0;gap:0;width:38px;height:38px;padding:0}.page-heading>.primary-btn svg{width:18px;height:18px}.profile-meta{align-items:flex-start;flex-direction:column}.profile-meta .secondary-btn{margin-top:0}.profile-stats{justify-content:space-between}.topbar .breadcrumb{max-width:160px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
+    .pf{display:grid;gap:6px;margin-bottom:12px;font-size:11px;color:var(--muted)}.pf input,.pf textarea{width:100%;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--panel-2);color:var(--text)}.pf input[type=color]{height:40px;padding:4px}#pfMsg{font-size:11px;color:var(--accent);min-height:16px}.profile-extra{font-size:12px;color:var(--muted);overflow-wrap:anywhere}.profile-extra a{color:var(--accent)}
+    #view-connect .chat-top{gap:8px}#view-connect .chat-top .post-author{flex:1;min-width:0}#view-connect .back{display:none}#view-connect .chat-body{overflow-y:auto;max-height:55vh}
+    #view-connect .bubble{cursor:pointer;overflow-wrap:anywhere}.bubble img{max-width:100%;border-radius:8px}.quote{border-left:2px solid currentColor;padding-left:7px;opacity:.75;margin-bottom:5px}.who{display:block}.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.bubble.mine .acts button{color:inherit}
+    #chatContext{display:flex;justify-content:space-between;gap:8px;padding:0 14px;font-size:11px;color:var(--muted)}.attach{cursor:pointer;font-size:22px;padding:0 6px}.chat-empty{font-size:12px;color:var(--muted);padding:12px}#chatForm[hidden]{display:none}
+    @media(max-width:760px){#view-connect .message-layout{display:block}#view-connect .conversation-list{display:block}#view-connect .chat-panel{display:none}#view-connect .message-layout.open .conversation-list{display:none}#view-connect .message-layout.open .chat-panel{display:flex;flex-direction:column}#view-connect .back{display:block;font-size:24px}}
+    .mo-row{display:flex;gap:8px;overflow-x:auto;margin-top:12px}.mo-row button{white-space:nowrap}.mo-row .on{color:var(--accent)}.feed-card img,.feed-card video,.modal img,.modal video{max-width:100%;border-radius:12px}.feed-card .post-actions{flex-wrap:wrap}.comment{font-size:12px;overflow-wrap:anywhere}.pf select{padding:10px;border-radius:10px;background:var(--panel-2);color:var(--text);border:1px solid var(--line)}
+    .skip{position:absolute;left:-999px;top:8px;z-index:200;background:var(--panel);color:var(--text);padding:10px 14px;border-radius:10px}.skip:focus{left:8px}
+    :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+    .toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%) translateY(20px);opacity:0;pointer-events:none;background:var(--panel);color:var(--text);border:1px solid var(--line);padding:11px 16px;border-radius:12px;font-size:12px;z-index:300;max-width:90vw;transition:opacity .2s,transform .2s}.toast.show{opacity:1;transform:translateX(-50%)}
+    .mob-search{display:none}.feed-card{content-visibility:auto;contain-intrinsic-size:auto 160px}.modal{overscroll-behavior:contain}
+    @media(max-width:760px){.mob-search{display:grid}button,.icon-btn{min-height:40px}input,textarea,select{font-size:16px!important}.bottom-nav,.mobile-nav{padding-bottom:env(safe-area-inset-bottom)}.toast{bottom:110px}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+    html{-webkit-text-size-adjust:100%}button,a,select{touch-action:manipulation}img,video{max-width:100%}
+  </style>
+</head>
+<body>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+  <symbol id="i-orbit" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(-35 12 12)"/><path d="M18.5 4.5h.01"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/></symbol>
+  <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="m12 3 1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z"/><path d="m19 14 1.2 2.8L23 18l-2.8 1.2L19 22l-1.2-2.8L15 18l2.8-1.2L19 14z"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16.2 7.8-2.1 6.3-6.3 2.1 2.1-6.3z"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M5 21a7 7 0 0 1 14 0"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8z"/></symbol>
+  <symbol id="i-comment" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/></symbol>
+  <symbol id="i-more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></symbol>
+  <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.6a8 8 0 0 1-1.5.9L16 21h-3l-.4-2.1a8 8 0 0 1-1.7-.7l-1.8.7-1.5-2.5L9 15a8 8 0 0 1 0-1.8l-1.4-1.1L9 9.7l1.8.6a8 8 0 0 1 1.6-.8L13 7h3l.4 2.1a8 8 0 0 1 1.6.8l1.8-.6 1.4 2.4-1.4 1.2a8 8 0 0 1-.4 2.1z" transform="translate(-1 -2)"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m18 6-12 12M6 6l12 12"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  <symbol id="i-hash" viewBox="0 0 24 24"><path d="M4 9h16M4 15h16M10 3 8 21m8-18-2 18"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+</svg>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark"><svg><use href="#i-orbit"/></svg></div><div><div class="brand-name">NOVA</div><div class="brand-caption">CONNECTED, DIFFERENTLY</div></div></div>
+    <div class="nav-label">WORKSPACE</div>
+    <nav class="nav-list" aria-label="Main navigation">
+      <button class="nav-item active" data-view="home"><svg><use href="#i-home"/></svg>Home</button>
+      <button class="nav-item" data-view="connect"><svg><use href="#i-message"/></svg>Connect <span class="nav-count">2</span></button>
+      <button class="nav-item" data-view="moments"><svg><use href="#i-sparkles"/></svg>Moments</button>
+      <button class="nav-item" data-view="circles"><svg><use href="#i-users"/></svg>Circles</button>
+      <button class="nav-item" data-view="discover"><svg><use href="#i-compass"/></svg>Discover</button>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="sidebar-note"><strong><i class="note-dot"></i> NOVA PREVIEW</strong><p>This is an early interactive foundation. Your activity is stored only in this browser demo.</p></div>
+      <nav class="nav-list">
+        <button class="nav-item" data-view="profile"><svg><use href="#i-user"/></svg>My profile</button>
+        <button class="nav-item" data-view="settings"><svg><use href="#i-settings"/></svg>Settings</button>
+      </nav>
+      <div class="user-mini"><div class="avatar">CC</div><div class="user-mini-info"><strong>John Cedric</strong><span>@cedric</span></div><button class="icon-btn" id="themeSide" aria-label="Change theme"><svg><use href="#i-moon"/></svg></button></div>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <div class="breadcrumb">NOVA <span style="padding:0 7px;opacity:.4">/</span> <strong id="crumb">Home</strong></div>
+      <div class="top-actions">
+        <div class="search-wrap"><svg><use href="#i-search"/></svg><input class="search" id="globalSearch" placeholder="Search NOVA..." aria-label="Search NOVA"></div>
+        <button class="icon-btn" id="themeTop" aria-label="Change theme"><svg><use href="#i-moon"/></svg></button>
+        <button class="icon-btn" id="notifications" aria-label="Notifications"><svg><use href="#i-bell"/></svg><i class="notification-dot"></i></button>
+      </div>
+    </header>
+    <div class="page">
+      <section class="view active" id="view-home">
+        <div class="page-heading"><div><div class="eyebrow">YOUR SPACE</div><h1>Good evening, Cedric.</h1><p>Your world, your people, all connected.</p></div><button class="primary-btn" data-create><svg><use href="#i-plus"/></svg>Create post</button></div>
+        <div class="hero"><div class="hero-content"><div class="eyebrow">WELCOME TO NOVA</div><h2>One world. Every connection.</h2><p>A more connected digital space for your conversations, communities and moments. Make it yours.</p><button class="primary-btn" data-view="discover">Explore NOVA <svg><use href="#i-arrow"/></svg></button></div></div>
+        <div class="grid-main">
+          <div><div class="section-head"><h3>Your feed</h3><button class="text-link" data-view="moments">View moments</button></div>
+            <div class="card composer"><div class="avatar">CC</div><button class="composer-input" data-create>Share something with your circles...</button></div>
+            <div id="homeFeed">
+              <article class="card feed-card"><div class="post-head"><div class="avatar green">AM</div><div class="post-author"><strong>Alex Morgan</strong><span>@alexmorgan · 18 min ago</span></div><button class="post-menu" aria-label="More"><svg><use href="#i-more"/></svg></button></div><p class="post-copy">A fresh start, a clearer mind, and a little more room for the things that matter. Here's to building something meaningful. ✦</p><div class="post-actions"><button class="post-action like-btn"><svg><use href="#i-heart"/></svg><span>24</span></button><button class="post-action"><svg><use href="#i-comment"/></svg><span>6 replies</span></button><button class="post-action"><svg><use href="#i-send"/></svg>Share</button></div></article>
+              <article class="card feed-card"><div class="post-head"><div class="avatar orange">JL</div><div class="post-author"><strong>Jamie Lee</strong><span>@jamielee · 1 hr ago</span></div><button class="post-menu" aria-label="More"><svg><use href="#i-more"/></svg></button></div><p class="post-copy">Design is not just how it looks. It's how naturally everything comes together. Working on a new creative project today.</p><div class="post-image"><svg><use href="#i-orbit"/></svg></div><div class="post-actions"><button class="post-action like-btn"><svg><use href="#i-heart"/></svg><span>18</span></button><button class="post-action"><svg><use href="#i-comment"/></svg><span>3 replies</span></button><button class="post-action"><svg><use href="#i-send"/></svg>Share</button></div></article>
+            </div>
+          </div>
+          <div class="side-stack">
+            <div class="card"><div class="section-head"><h3>Recent activity</h3><button class="text-link" id="activityMore">See all</button></div>
+              <div class="activity-row"><div class="avatar green" style="width:30px;height:30px;font-size:10px">AM</div><div class="activity-copy"><strong>Alex Morgan</strong> sent you a message.<span>2 minutes ago</span></div></div>
+              <div class="activity-row"><div class="avatar blue" style="width:30px;height:30px;font-size:10px">GS</div><div class="activity-copy"><strong>Gaming Circle</strong> posted an update.<span>24 minutes ago</span></div></div>
+              <div class="activity-row"><div class="avatar orange" style="width:30px;height:30px;font-size:10px">JL</div><div class="activity-copy"><strong>Jamie Lee</strong> reacted to your post.<span>1 hour ago</span></div></div>
+            </div>
+            <div class="card"><div class="section-head"><h3>Your circles</h3><button class="text-link" data-view="circles">Explore</button></div>
+              <div class="circle-row"><div class="circle-icon"><svg><use href="#i-users"/></svg></div><div class="circle-info"><strong>Gaming Circle</strong><span>128 members</span></div><span class="online-pill">Active</span></div>
+              <div class="circle-row"><div class="circle-icon"><svg><use href="#i-hash"/></svg></div><div class="circle-info"><strong>Design Lab</strong><span>46 members</span></div></div>
+              <div class="circle-row"><div class="circle-icon"><svg><use href="#i-lock"/></svg></div><div class="circle-info"><strong>Close Friends</strong><span>8 members</span></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="view" id="view-connect">
+        <div class="page-heading"><div><div class="eyebrow">STAY IN TOUCH</div><h1>Connect</h1><p>Your conversations, together in one place.</p></div><button class="primary-btn" id="newMessage"><svg><use href="#i-plus"/></svg>New message</button></div>
+        <div class="message-layout">
+          <aside class="conversation-list"><h3>Messages</h3><input class="conversation-search" id="conversationSearch" placeholder="Search conversations...">
+            <button class="conversation selected" data-chat="alex"><div class="avatar green">AM</div><div class="post-author"><strong>Alex Morgan</strong><span>Are we still meeting later?</span></div><span class="conversation-time">2m</span></button>
+            <button class="conversation" data-chat="gaming"><div class="avatar blue">GC</div><div class="post-author"><strong>Gaming Circle</strong><span>Sam: Scrim schedule is up</span></div><span class="conversation-time">18m</span></button>
+            <button class="conversation" data-chat="jamie"><div class="avatar orange">JL</div><div class="post-author"><strong>Jamie Lee</strong><span>That new concept looks great!</span></div><span class="conversation-time">1h</span></button>
+            <button class="conversation" data-chat="sam"><div class="avatar" style="background:linear-gradient(140deg,#ba8adf,#7045a5)">SK</div><div class="post-author"><strong>Sam Kim</strong><span>Sent an attachment</span></div><span class="conversation-time">3h</span></button>
+          </aside>
+          <div class="chat-panel"><div class="chat-top"><div class="avatar green" id="chatAvatar">AM</div><div class="post-author"><strong id="chatName">Alex Morgan</strong><span><i class="note-dot"></i>Active now</span></div><button class="icon-btn" aria-label="More options"><svg><use href="#i-more"/></svg></button></div><div class="chat-body" id="chatBody"><div class="chat-date">TODAY</div><div class="bubble">Hey! How's the NOVA project coming along?<div class="bubble-time">7:41 PM</div></div><div class="bubble mine">It's taking shape. Working on the foundation right now.<div class="bubble-time">7:43 PM</div></div><div class="bubble">That sounds exciting. Are we still meeting later?<div class="bubble-time">7:45 PM</div></div></div><form class="chat-compose" id="chatForm"><input id="chatInput" placeholder="Write a message..." autocomplete="off" aria-label="Write a message"><button class="send-btn" aria-label="Send message"><svg><use href="#i-send"/></svg></button></form></div>
+        </div>
+      </section>
+      <section class="view" id="view-moments">
+        <div class="page-heading"><div><div class="eyebrow">SHARE YOUR WORLD</div><h1>Moments</h1><p>Ideas, updates and little things worth sharing.</p></div><button class="primary-btn" data-create><svg><use href="#i-plus"/></svg>Create moment</button></div>
+        <div class="card composer"><div class="avatar">CC</div><button class="composer-input" data-create>What's happening, Cedric?</button></div>
+        <div id="momentsFeed" style="margin-top:16px">
+          <article class="card feed-card"><div class="post-head"><div class="avatar green">AM</div><div class="post-author"><strong>Alex Morgan</strong><span>@alexmorgan · 18 min ago</span></div><button class="post-menu"><svg><use href="#i-more"/></svg></button></div><p class="post-copy">A fresh start, a clearer mind, and a little more room for the things that matter. Here's to building something meaningful. ✦</p><div class="post-actions"><button class="post-action like-btn"><svg><use href="#i-heart"/></svg><span>24</span></button><button class="post-action"><svg><use href="#i-comment"/></svg><span>6 replies</span></button><button class="post-action"><svg><use href="#i-send"/></svg>Share</button></div></article>
+          <article class="card feed-card"><div class="post-head"><div class="avatar orange">JL</div><div class="post-author"><strong>Jamie Lee</strong><span>@jamielee · 1 hr ago</span></div><button class="post-menu"><svg><use href="#i-more"/></svg></button></div><p class="post-copy">Design is not just how it looks. It's how naturally everything comes together. Working on a new creative project today.</p><div class="post-image"><svg><use href="#i-orbit"/></svg></div><div class="post-actions"><button class="post-action like-btn"><svg><use href="#i-heart"/></svg><span>18</span></button><button class="post-action"><svg><use href="#i-comment"/></svg><span>3 replies</span></button><button class="post-action"><svg><use href="#i-send"/></svg>Share</button></div></article>
+        </div>
+      </section>
+      <section class="view" id="view-circles">
+        <div class="page-heading"><div><div class="eyebrow">FIND YOUR PEOPLE</div><h1>Circles</h1><p>Communities built around what brings people together.</p></div><button class="primary-btn" id="createCircle"><svg><use href="#i-plus"/></svg>Create circle</button></div>
+        <div class="content-grid">
+          <article class="feature-card"><div class="circle-icon"><svg><use href="#i-users"/></svg></div><h3>Gaming Circle</h3><p>Find teammates, share strategies and organize your next match.</p><span class="online-pill" style="margin-top:auto">128 members</span></article>
+          <article class="feature-card"><div class="circle-icon"><svg><use href="#i-sparkles"/></svg></div><h3>Design Lab</h3><p>A space for creative minds to share ideas and get inspired.</p><span class="online-pill" style="margin-top:auto">46 members</span></article>
+          <article class="feature-card"><div class="circle-icon"><svg><use href="#i-hash"/></svg></div><h3>Tech & Build</h3><p>Developers learning, building and sharing what they make.</p><span class="online-pill" style="margin-top:auto">93 members</span></article>
+          <article class="feature-card"><div class="circle-icon"><svg><use href="#i-lock"/></svg></div><h3>Close Friends</h3><p>Your private space for the people closest to you.</p><span class="online-pill" style="margin-top:auto">8 members · Private</span></article>
+        </div>
+      </section>
+      <section class="view" id="view-discover">
+        <div class="page-heading"><div><div class="eyebrow">EXPAND YOUR WORLD</div><h1>Discover</h1><p>Find people, ideas and communities worth your time.</p></div></div>
+        <div class="discover-search"><input id="discoverInput" placeholder="Search people, circles or interests..."><button class="primary-btn" id="discoverBtn"><svg><use href="#i-search"/></svg>Search</button></div>
+        <div class="section-head"><h3>Explore communities</h3></div>
+        <div class="content-grid">
+          <article class="feature-card"><div class="circle-icon"><svg><use href="#i-users"/></svg></div><h3>Gaming & Esports</h3><p>Competitive play, casual games and finding your next squad.</p><button class="text-link" style="margin:12px 0 0;padding:0" data-view="circles">Explore circles →</button></article>
+          <article class="feature-card"><div class="circle-icon"><svg><use href="#i-sparkles"/></svg></div><h3>Art & Design</h3><p>Creative work, visual inspiration and design discussions.</p><button class="text-link" style="margin:12px 0 0;padding:0" data-view="circles">Explore circles →</button></article>
+          <article class="feature-card"><div class="circle-icon"><svg><use href="#i-compass"/></svg></div><h3>Technology</h3><p>Software, gadgets, development and emerging ideas.</p><button class="text-link" style="margin:12px 0 0;padding:0" data-view="circles">Explore circles →</button></article>
+        </div>
+      </section>
+      <section class="view" id="view-profile">
+        <div class="page-heading"><div><div class="eyebrow">YOUR IDENTITY</div><h1>My profile</h1><p>How you show up in the NOVA ecosystem.</p></div><button class="secondary-btn" id="editProfile"><svg><use href="#i-settings"/></svg>Edit profile</button></div>
+        <div class="profile-cover"></div><div class="profile-card"><div class="profile-meta"><div><div class="avatar profile-avatar">CC</div><div class="profile-name" id="profileName">John Cedric Castro</div><div class="profile-handle" id="profileHandle">@cedric</div></div><button class="secondary-btn" data-view="settings">Account settings</button></div><p class="profile-bio" id="profileBio">Building things, exploring technology, and connecting ideas. ✦</p><div class="profile-stats"><div><strong id="postCount">0</strong><span>Moments</span></div><div><strong>128</strong><span>Connections</span></div><div><strong>3</strong><span>Circles</span></div></div></div>
+      </section>
+      <section class="view" id="view-settings">
+        <div class="page-heading"><div><div class="eyebrow">MAKE IT YOURS</div><h1>Settings</h1><p>Manage your NOVA preview experience.</p></div></div>
+        <div class="settings-list">
+          <div class="setting-row"><div class="circle-icon"><svg><use href="#i-sun"/></svg></div><div><strong>Appearance</strong><span>Switch between dark and light themes.</span></div><button id="themeSetting">Change theme</button></div>
+          <div class="setting-row"><div class="circle-icon"><svg><use href="#i-user"/></svg></div><div><strong>Profile</strong><span>Update your display name and bio.</span></div><button id="editProfileSetting">Edit profile</button></div>
+          <div class="setting-row"><div class="circle-icon"><svg><use href="#i-lock"/></svg></div><div><strong>Account access</strong><span>Sign in or create a NOVA account when Firebase is configured.</span></div><button id="openAuth">Account</button></div>
+          <div class="setting-row"><div class="circle-icon"><svg><use href="#i-lock"/></svg></div><div><strong>Privacy & safety</strong><span>Privacy controls will be available with account services.</span></div><span class="online-pill">Planned</span></div>
+          <div class="setting-row"><div class="circle-icon"><svg><use href="#i-bell"/></svg></div><div><strong>Notifications</strong><span>Shows unread chats, comments, announcements and events from this device.</span></div><span class="online-pill">Local</span></div>
+        </div>
+        <p style="font-size:10px;color:var(--muted);margin:20px 2px">NOVA v1.0.0</p>
+      </section>
+    </div>
+  </main>
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <button class="active" data-view="home"><svg><use href="#i-home"/></svg>Home</button>
+    <button data-view="connect"><svg><use href="#i-message"/></svg>Connect</button>
+    <button data-view="moments"><svg><use href="#i-sparkles"/></svg>Moments</button>
+    <button data-view="circles"><svg><use href="#i-users"/></svg>Circles</button>
+    <button data-view="profile"><svg><use href="#i-user"/></svg>Profile</button>
+  </nav>
+</div>
+
+<div class="auth-backdrop" id="authScreen" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+  <div class="auth-shell">
+    <div class="auth-brand"><div class="brand-mark"><svg><use href="#i-orbit"/></svg></div><div><div class="brand-name">NOVA</div><div class="brand-caption">CONNECTED, DIFFERENTLY</div></div></div>
+    <div class="eyebrow">YOUR WORLD STARTS HERE</div>
+    <h2 class="auth-title" id="authTitle">Welcome to NOVA.</h2>
+    <p class="auth-subtitle" id="authSubtitle">Sign in to continue to your connected social space.</p>
+    <div class="auth-tabs"><button class="auth-tab active" id="loginTab" type="button">Sign in</button><button class="auth-tab" id="registerTab" type="button">Create account</button></div>
+    <form id="authForm">
+      <div class="auth-field auth-hidden" id="nameField"><label for="authName">DISPLAY NAME</label><input id="authName" maxlength="40" autocomplete="name" placeholder="Your name"></div>
+      <div class="auth-field"><label for="authEmail">EMAIL ADDRESS</label><input id="authEmail" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+      <div class="auth-field"><label for="authPassword">PASSWORD</label><input id="authPassword" type="password" minlength="6" autocomplete="current-password" required placeholder="At least 6 characters"></div>
+      <label class="auth-field auth-hidden" id="consentField" style="display:flex;gap:8px;align-items:flex-start;font-size:12px;line-height:1.4"><input type="checkbox" id="authConsent" style="width:auto;margin-top:2px"><span>I am 13 or older and agree to the <a href="#" data-legal="terms">Terms of Service</a> and <a href="#" data-legal="privacy">Privacy Policy</a>.</span></label>
+      <button class="primary-btn auth-submit" id="authSubmit" type="submit">Sign in</button>
+    </form>
+    <button class="text-link" id="forgotPassword" type="button" style="display:block;margin:13px auto 0">Forgot password?</button>
+    <p class="auth-message" id="authMessage" aria-live="polite"></p>
+    <div class="auth-preview"><p>Just exploring the interface?</p><button class="secondary-btn" id="continuePreview" type="button">Continue in preview mode</button></div>
+    <p class="auth-foot"><a href="#" data-legal="terms">Terms</a> · <a href="#" data-legal="privacy">Privacy</a></p>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="postModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal"><div class="modal-head"><h3 id="modalTitle">Create a moment</h3><button class="icon-btn" id="closeModal" aria-label="Close"><svg><use href="#i-close"/></svg></button></div><textarea id="postText" maxlength="500" placeholder="What's on your mind?"></textarea><div class="modal-footer"><button class="secondary-btn" id="cancelPost">Cancel</button><button class="primary-btn" id="publishPost"><svg><use href="#i-sparkles"/></svg>Publish</button></div></div></div>
+<div class="modal-backdrop" id="profileModal" role="dialog" aria-modal="true" aria-labelledby="profileModalTitle"><div class="modal" style="max-height:90vh;overflow:auto"><div class="modal-head"><h3 id="profileModalTitle">Edit profile</h3><button class="icon-btn" id="closeProfileModal" aria-label="Close"><svg><use href="#i-close"/></svg></button></div><label class="pf">Display name<input id="editName" maxlength="40"></label><label class="pf">Username<input id="editUser" maxlength="20" autocomplete="off"></label><label class="pf">Bio<textarea id="editBio" maxlength="160"></textarea></label><label class="pf">Location<input id="editLoc" maxlength="60"></label><label class="pf">Website<input id="editSite" maxlength="100" placeholder="https://example.com"></label><label class="pf">Profile photo<input id="editAvatar" type="file" accept="image/*"></label><label class="pf">Cover photo<input id="editCover" type="file" accept="image/*"></label><label class="pf">Profile color<input id="editColor" type="color"></label><button class="secondary-btn" id="clearPhotos">Remove photos</button><label class="pf">Interests (up to 5, comma-separated)<input id="editInt" maxlength="80" placeholder="design, gaming, music"></label><label class="pf">Profile visibility<select id="editVis"><option value="public">Public: signed-in members can view</option><option value="private">Private: only you</option></select></label><p id="pfMsg" role="alert"></p><div class="modal-footer"><button class="secondary-btn" id="cancelProfile">Cancel</button><button class="primary-btn" id="saveProfile">Save changes</button></div></div></div>
+<script>
+(() => {
+  const $ = (s, root=document) => root.querySelector(s);
+  const $$ = (s, root=document) => [...root.querySelectorAll(s)];
+  const icon = name => `<svg aria-hidden="true"><use href="#i-${name}"></use></svg>`;
+  const viewNames = {home:"Home",connect:"Connect",moments:"Moments",circles:"Circles",discover:"Discover",profile:"My profile",settings:"Settings"};
+  function showView(name){
+    if(!viewNames[name]) return;
+    $$(".view").forEach(v=>v.classList.toggle("active",v.id===`view-${name}`));
+    $$("[data-view]").forEach(b=>b.classList.toggle("active",b.dataset.view===name));
+    $("#crumb").textContent=viewNames[name];
+    window.scrollTo({top:0,behavior:"smooth"});
+  }
+  document.addEventListener("click",e=>{
+    const nav=e.target.closest("[data-view]");
+    if(nav) showView(nav.dataset.view);
+  });
+  function setTheme(theme){
+    document.documentElement.dataset.theme=theme;
+    const use=theme==="dark"?"moon":"sun";
+    ["#themeTop","#themeSide"].forEach(sel=>{const b=$(sel);if(b)b.innerHTML=icon(use)});
+    localStorage.setItem("nova-theme",theme);
+  }
+  setTheme(localStorage.getItem("nova-theme")||"dark");
+  ["#themeTop","#themeSide","#themeSetting"].forEach(sel=>{const b=$(sel);if(b)b.addEventListener("click",()=>setTheme(document.documentElement.dataset.theme==="dark"?"light":"dark"))});
+  const postModal=$("#postModal");
+  const MK="nova-moments",DAY=864e5;
+  let mo={posts:[
+    {id:"s1",name:"Alex Morgan",text:"A fresh start, a clearer mind, and a little more room for the things that matter.",at:Date.now()-18*6e4,comments:[]},
+    {id:"s2",name:"Jamie Lee",text:"Design is not just how it looks. It's how naturally everything comes together.",at:Date.now()-36e5,comments:[]}
+  ],stories:[]};
+  try{mo=JSON.parse(localStorage.getItem(MK))||mo}catch{}
+  let tab="All",media=null,openId=null;
+  const mk=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n};
+  const act=(text,fn)=>{const n=mk("button","post-action",text);n.type="button";n.onclick=fn;return n};
+  const myName=()=>$("#profileName").textContent;
+  const ago=t=>{const n=Math.floor((Date.now()-t)/6e4);return n<1?"just now":n<60?n+" min ago":n<1440?Math.floor(n/60)+" hr ago":Math.floor(n/1440)+" d ago"};
+  const realM=()=>!!window.NOVA_API?.momentsReady?.();
+  const HK="nova-hidden";let hid=new Set();try{hid=new Set(JSON.parse(localStorage.getItem(HK))||[])}catch{}
+  function store(){if(realM())return true;try{localStorage.setItem(MK,JSON.stringify(mo,(k,v)=>k==="temp"?undefined:v));return true}catch{alert("Browser storage is full. Your latest change will be lost on reload.");return false}}
+  function view(x){
+    if(x.temp){const v=mk("video");v.src=x.temp;v.controls=true;return v}
+    if(x.img){const i=mk("img");i.loading="lazy";i.decoding="async";i.src=x.img;i.alt="Attached photo";return i}
+    return x.video?mk("p","chat-empty","Video preview ended when the page reloaded."):null;
+  }
+  function card(p){
+    const c=mk("article","card feed-card"),head=mk("div","post-head"),who=mk("div","post-author"),name=p.mine?myName():p.name;
+    who.append(mk("strong",null,name),mk("span",null,(p.repost?"Reposted from "+p.repost+" · ":"")+ago(p.at)+(p.mine?" · "+p.audience:"")));
+    const av=mk("div","avatar blue",p.mine?"CC":name.split(" ").map(w=>w[0]).join("").slice(0,2));head.append(av,who);
+    c.append(head,mk("p","post-copy",p.text));const v=view(p);if(v)c.append(v);
+    const row=mk("div","post-actions");
+    row.append(
+      act((p.liked?"♥ ":"♡ ")+(p.likes??(p.liked?1:0)),()=>{if(realM()){window.NOVA_API.like(p.id,!p.liked).catch(er=>alert(er.message));return}p.liked=!p.liked;mdone()}),
+      act("Comments"+(realM()?(p.cc!=null?" "+p.cc:""):" "+p.comments.length),()=>{openId=openId===p.id?null:p.id;if(realM()&&openId)window.NOVA_API.watchComments(openId);render()}),
+      act("Repost",()=>{if(!confirm("Repost this to your feed?"))return;if(realM()){window.NOVA_API.repost(p).catch(er=>alert(er.message));return}mo.posts.unshift({id:"p"+Date.now(),mine:true,audience:"Friends",text:p.text,img:p.img,video:p.video,temp:p.temp,repost:p.repost||name,at:Date.now(),comments:[]});mdone()}),
+      act(p.saved?"Saved":"Save",()=>{if(realM()){window.NOVA_API.save(p,!p.saved).catch(er=>alert(er.message));return}p.saved=!p.saved;mdone()}),
+      p.mine?act("Delete",()=>{if(confirm("Delete this moment?")){if(realM()){window.NOVA_API.deletePost(p).catch(er=>alert(er.message));return}mo.posts=mo.posts.filter(x=>x!==p);mdone()}}):act("Report",()=>{if(realM()){window.NOVA_API.reportDialog(p).then(ok=>{if(ok){hid.add(p.id);try{localStorage.setItem(HK,JSON.stringify([...hid]))}catch{}render()}});return}if(confirm(realM()?"Report and hide this post?":"Hide this post? Reports aren't sent anywhere until NOVA has a backend.")){if(realM()){window.NOVA_API.report(p).catch(()=>{});hid.add(p.id);try{localStorage.setItem(HK,JSON.stringify([...hid]))}catch{}render();return}p.hidden=true;mdone()}}));
+    if(realM()&&!p.mine&&p.by)row.append(act("Block",()=>{if(confirm("Block "+name+"? You won't see their posts, and they can't message you."))window.NOVA_API.block({uid:p.by,u:"",name}).catch(er=>alert(er.message))}));
+    if(realM()&&p.priv)[...row.children].slice(0,3).forEach(n=>n.remove());
+    c.append(row);
+    if(openId===p.id){
+      p.comments.forEach((t,i)=>{const o=typeof t==="object",l=mk("p","comment",o?t.who+": "+t.text:myName()+": "+t);if(!o||t.mine||p.mine)l.append(act("Remove",()=>{if(o){window.NOVA_API.delComment(p.id,t.id).catch(er=>alert(er.message));return}p.comments.splice(i,1);mdone()}));c.append(l)});
+      const f=mk("form","chat-compose"),inp=mk("input"),go=mk("button","secondary-btn","Reply");inp.placeholder="Write a comment";inp.maxLength=200;
+      f.append(inp,go);f.onsubmit=e=>{e.preventDefault();if(inp.value.trim()){if(realM()){window.NOVA_API.comment(p.id,inp.value.trim()).catch(er=>alert(er.message));inp.value="";return}p.comments.push(inp.value.trim());mdone()}};c.append(f);
+    }
+    return c;
+  }
+  const tabs=mk("div","mo-row"),strip=mk("div","mo-row");$("#momentsFeed").before(strip,tabs);
+  const more=act("Load more",()=>window.NOVA_API.loadMore());more.hidden=true;$("#momentsFeed").after(more);
+  function render(){
+    const posts=mo.posts.filter(p=>!p.hidden&&!hid.has(p.id)),shown=posts.filter(p=>tab==="All"?!p.savedOnly:(tab==="Saved"?p.saved:p.mine||p.liked||p.comments.length));
+    $("#momentsFeed").replaceChildren(...(shown.length?shown.map(card):[mk("p","chat-empty",tab==="Saved"?"Nothing saved yet.":"No moments yet.")]));
+    $("#homeFeed").replaceChildren(...posts.slice(0,3).map(card));
+    tabs.replaceChildren(...["All","Saved","My activity"].map(t=>{const n=act(t,()=>{tab=t;render()});if(t===tab)n.classList.add("on");return n}));
+    mo.stories=mo.stories.filter(x=>Date.now()-x.at<DAY);
+    strip.replaceChildren(act("+ Add story",()=>openPost(true)),...mo.stories.map(x=>act((x.name||myName())+" · "+ago(x.at),()=>{
+      const d=mk("div","modal-backdrop open"),box=mk("div","modal");box.append(mk("p",null,x.text));const v=view(x);if(v)box.append(v);
+      box.append(act("Close",()=>d.remove()),(realM()&&!x.mine?document.createComment(""):act("Delete story",()=>{if(realM()){window.NOVA_API.deleteStory(x.id).catch(er=>alert(er.message));d.remove();return}mo.stories=mo.stories.filter(y=>y!==x);d.remove();mdone()})));d.append(box);document.body.append(d)})));
+    more.hidden=!(realM()&&tab==="All"&&window.NOVA_API.canLoadMore());
+    $("#postCount").textContent=mo.posts.filter(p=>p.mine).length;
+  }
+  function mdone(){store();render()}
+  $(".modal-footer",postModal).before(Object.assign(mk("div"),{innerHTML:'<label class="pf">Photo or video<input type="file" id="postFile" accept="image/*,video/*"></label><label class="pf" id="audWrap">Audience<select id="postAud"><option>Public</option><option>Friends</option><option>Only me</option></select></label><p id="postNote" class="chat-empty"></p>'}));
+  let story=false;
+  const note=t=>$("#postNote").textContent=t;
+  function openPost(isStory){story=isStory===true;media=null;$("#postText").value=$("#postFile").value="";note(story?"Stories disappear after 24 hours.":"Audience is saved as a label. It is enforced only once a backend exists.");$("#modalTitle").textContent=story?"Add a story":"Create a moment";$("#audWrap").hidden=story;postModal.classList.add("open");$("#postText").focus()}
+  const closePost=()=>postModal.classList.remove("open");
+  $("#postFile").addEventListener("change",e=>{
+    const f=e.target.files[0];media=null;if(!f)return;
+    if(f.type.startsWith("video/")){media={video:true,temp:URL.createObjectURL(f)};return note("Video stays only until you reload. Uploads need Firebase Storage.")}
+    const img=new Image(),url=URL.createObjectURL(f);
+    img.onload=()=>{const r=Math.min(1,900/Math.max(img.width,img.height)),cv=mk("canvas");cv.width=img.width*r;cv.height=img.height*r;cv.getContext("2d").drawImage(img,0,0,cv.width,cv.height);media={img:cv.toDataURL("image/jpeg",.75)};URL.revokeObjectURL(url);note("Photo ready.")};
+    img.onerror=()=>note("That file couldn't be read.");img.src=url;
+  });
+  $$("[data-create]").forEach(b=>b.addEventListener("click",openPost));
+  $("#closeModal").addEventListener("click",closePost);$("#cancelPost").addEventListener("click",closePost);
+  postModal.addEventListener("click",e=>{if(e.target===postModal)closePost()});
+  $("#publishPost").addEventListener("click",()=>{
+    const text=$("#postText").value.trim();if(!text&&!media)return note("Write something or add a photo or video.");
+    if(realM()){if(media?.video)return note("Videos need paid storage, so photos only for now.");const aud=$("#postAud").value;if(!story&&aud==="Friends")return note("Friends audience arrives with real connections. Choose Public or Only me.");
+      const b=$("#publishPost");b.disabled=true;window.NOVA_API.publish({text,img:media?.img||"",priv:aud==="Only me",story}).then(()=>{closePost();showView("moments")}).catch(er=>note(er.message)).finally(()=>b.disabled=false);return}
+    const item={id:"p"+Date.now(),mine:true,text,at:Date.now(),comments:[],audience:$("#postAud").value,...media};
+    (story?mo.stories:mo.posts).unshift(item);mdone();closePost();showView("moments");
+  });
+  window.addEventListener("nova-posts",e=>{mo.posts=e.detail.posts;mo.stories=e.detail.stories;render()});
+  render();
+  const CK="nova-chats";
+  const m=(who,text,time)=>({who,text,time});
+  let chats={
+    alex:{name:"Alex Morgan",unread:1,messages:[m("Alex","Hey! How's the NOVA project coming along?","7:41 PM"),m("me","It's taking shape. Working on the foundation right now.","7:43 PM"),m("Alex","That sounds exciting. Are we still meeting later?","7:45 PM")]},
+    gaming:{name:"Gaming Circle",group:["Sam","Jamie"],unread:1,messages:[m("Sam","Scrim schedule is up for this weekend.","7:20 PM"),m("me","Thanks! I'll check the details.","7:22 PM")]},
+    jamie:{name:"Jamie Lee",messages:[m("Jamie","That new concept looks great!","6:12 PM")]},
+    sam:{name:"Sam Kim",messages:[m("Sam","Let me know what you think.","4:03 PM")]}
+  };
+  try{chats=JSON.parse(localStorage.getItem(CK))||chats}catch{}
+  const real=()=>!!window.NOVA_API?.connectReady?.();
+  const FK="nova-chatflags";let flags={};try{flags=JSON.parse(localStorage.getItem(FK))||{}}catch{}
+  let pending=null;
+  let current=null,reply=null,editing=null,file=null,showArchived=false,picked=null;
+  const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n};
+  const btn=(text,fn,cls="text-link")=>{const n=el("button",cls,text);n.type="button";n.onclick=fn;return n};
+  const inits=n=>n.split(/\s+/).map(w=>w[0]).slice(0,2).join("").toUpperCase();
+  const root=$("#view-connect .message-layout"),list=$(".conversation-list",root),panel=$(".chat-panel",root);
+  list.innerHTML='<h3>Messages</h3><input class="conversation-search" id="conversationSearch" placeholder="Search chats and messages" aria-label="Search chats and messages"><div id="chatTools"></div><div id="chatList"></div>';
+  panel.innerHTML='<div class="chat-top"></div><div class="chat-body" id="chatBody"></div><div id="chatContext"></div><form class="chat-compose" id="chatForm"><label class="attach" title="Attach a file">+<input type="file" id="chatFile" hidden></label><input id="chatInput" placeholder="Write a message..." autocomplete="off" aria-label="Write a message"><button class="send-btn" aria-label="Send message"><svg><use href="#i-send"/></svg></button></form>';
+  const search=$("#conversationSearch"),input=$("#chatInput"),body=$("#chatBody"),context=$("#chatContext");
+  function save(){if(real()){Object.entries(chats).forEach(([k,c])=>{flags[k]={pinned:!!c.pinned,archived:!!c.archived}});try{localStorage.setItem(FK,JSON.stringify(flags))}catch{}return true}try{localStorage.setItem(CK,JSON.stringify(chats));return true}catch{context.textContent="Browser storage is full. This change will be lost on reload.";return false}}
+  const preview=x=>!x?"No messages yet":x.deleted?"Message deleted":x.text||x.file?.name||"";
+  function renderList(){
+    const q=search.value.trim().toLowerCase(),box=$("#chatList");box.replaceChildren();
+    Object.entries(chats).filter(([k,c])=>!!c.archived===showArchived&&(c.name+" "+c.messages.map(x=>x.deleted?"":x.text).join(" ")).toLowerCase().includes(q))
+    .sort(([,a],[,b])=>(!!b.pinned-!!a.pinned)||((b.at||0)-(a.at||0))).forEach(([k,c])=>{
+      const row=btn("",()=>openChat(k),"conversation"+(k===current?" selected":""));
+      const info=el("div","post-author");info.append(el("strong",null,(c.pinned?"📌 ":"")+c.name),el("span",null,c.messages.length?preview(c.messages.at(-1)):(c.preview||"No messages yet")));
+      row.append(el("div","avatar blue",inits(c.name)),info);if(c.unread)row.append(el("span","nav-count",c.unread));box.append(row);
+    });
+    if(!box.children.length)box.append(el("p","chat-empty",q?"No matches.":showArchived?"No archived chats.":"No chats. Start a new one."));
+    const total=Object.values(chats).reduce((n,c)=>n+(c.unread||0),0),badge=$('.nav-item[data-view="connect"] .nav-count');
+    if(badge){badge.textContent=total;badge.hidden=!total}
+    $("#chatTools").replaceChildren(btn(showArchived?"Back to inbox":"Archived",()=>{showArchived=!showArchived;renderList()}));
+  }
+  function setContext(){
+    context.replaceChildren();const t=editing?"Editing message":reply?"Replying to: "+preview(reply):file?"Attached: "+file.name:"";
+    if(t)context.append(el("span",null,t),btn("Cancel",()=>{if(editing)input.value="";reply=editing=file=null;$("#chatFile").value="";setContext()}));
+  }
+  function renderChat(){
+    const c=chats[current],top=$(".chat-top",panel);top.replaceChildren();body.replaceChildren();$("#chatForm").hidden=!c;
+    if(!c){body.append(el("p","chat-empty","Select a chat."));return}
+    const info=el("div","post-author");info.append(el("strong",null,c.name),el("span",null,c.group?"You, "+c.group.join(", "):"Sample contact"));
+    const toggle=key=>{c[key]=!c[key];if(key==="archived"){current=null;root.classList.remove("open")}save();renderChat();renderList()};
+    top.append(btn("‹",()=>root.classList.remove("open"),"text-link back"),el("div","avatar blue",inits(c.name)),info,btn(c.pinned?"Unpin":"Pin",()=>toggle("pinned")),btn(c.archived?"Unarchive":"Archive",()=>toggle("archived")),...(real()&&c.other?[btn("Block",()=>{if(confirm("Block "+c.name+"? They won't be able to message you."))window.NOVA_API.block({uid:c.other.uid,u:c.other.u,name:c.other.name}).catch(er=>alert(er.message))})]:[]));
+    if(real()&&window.NOVA_API.hasEarlier?.())body.append(btn("Load earlier messages",()=>window.NOVA_API.earlier()));
+    c.messages.forEach((x,i)=>{
+      const b=el("div","bubble"+(x.who==="me"?" mine":""));b.tabIndex=0;
+      if(c.group&&x.who!=="me")b.append(el("strong","who",x.who));
+      if(x.reply)b.append(el("div","quote",x.reply));
+      if(x.deleted)b.append(el("em",null,"Message deleted"));else{
+        if(x.file?.data){const im=el("img");im.loading="lazy";im.decoding="async";im.src=x.file.data;im.alt=x.file.name;b.append(im)}
+        else if(x.file)b.append(el("div","quote","📎 "+x.file.name+" (name only, not uploaded)"));
+        b.append(el("div",null,x.text));
+      }
+      if(x.react)b.append(el("div",null,x.react));
+      b.append(el("div","bubble-time",x.time+(x.edited?" · edited":"")+(x.seen?" · Seen":"")));
+      if(picked===i&&!x.deleted){
+        const acts=el("div","acts");
+        ["👍","❤️","😂"].forEach(r=>acts.append(btn(r,()=>{if(real()){picked=null;renderChat();window.NOVA_API.react(current,x.id,x.myReact===r?null:r).catch(er=>alert(er.message));return}x.react=x.react===r?"":r;done()})));
+        acts.append(btn("Reply",()=>{reply=x;editing=null;picked=null;setContext();renderChat();input.focus()}));
+        if(x.who==="me")acts.append(btn("Edit",()=>{editing=x;reply=file=null;input.value=x.text;picked=null;setContext();renderChat();input.focus()}),btn("Delete",()=>{if(real()){if(confirm("Delete this message for everyone?")){picked=null;renderChat();window.NOVA_API.del(current,x.id).catch(er=>alert(er.message))}return}x.deleted=true;x.text="";delete x.file;delete x.react;if(editing===x){editing=null;input.value="";setContext()}done()}));
+        b.append(acts);
+      }
+      const pick=e=>{if(e.target.closest("button"))return;picked=picked===i?null:i;renderChat()};
+      b.onclick=pick;b.onkeydown=e=>{if(e.key==="Enter")pick(e)};
+      body.append(b);
+    });
+  }
+  function done(){picked=null;save();renderChat();renderList()}
+  function openChat(k){current=k;reply=editing=file=picked=null;input.value="";chats[k].unread=0;if(real()){window.NOVA_API.watch(k);window.NOVA_API.markRead(k)}root.classList.add("open");setContext();done();body.scrollTop=body.scrollHeight}
+  $("#chatFile").addEventListener("change",e=>{
+    const f=e.target.files[0];if(!f)return;editing=null;const id=current;
+    if(!f.type.startsWith("image/")){if(real()){alert("Only images can be sent on the free plan.");e.target.value="";return}file={name:f.name};setContext();return}
+    const img=new Image(),url=URL.createObjectURL(f);
+    img.onload=()=>{URL.revokeObjectURL(url);if(id!==current)return;const r=Math.min(1,640/Math.max(img.width,img.height)),cv=el("canvas");cv.width=img.width*r;cv.height=img.height*r;cv.getContext("2d").drawImage(img,0,0,cv.width,cv.height);file={name:f.name,data:cv.toDataURL("image/jpeg",.7)};setContext()};
+    img.onerror=()=>context.textContent="That image couldn't be read.";img.src=url;
+  });
+  $("#chatForm").addEventListener("submit",e=>{
+    e.preventDefault();const text=input.value.trim(),c=chats[current];if(!c||(!text&&!file))return;
+    if(real()){const id=current,ed=editing,rp=reply,fl=file;
+      (async()=>{try{if(ed){if(!text)return;await window.NOVA_API.edit(id,ed.id,text)}else await window.NOVA_API.send({id,text,replyText:rp?preview(rp).slice(0,80):"",imageURL:fl?.data||""});body.scrollTop=body.scrollHeight}catch(er){alert(er.message)}})();
+      reply=editing=file=null;input.value="";$("#chatFile").value="";setContext();return}
+    if(editing){if(!text)return;editing.text=text;editing.edited=true}
+    else{const x=m("me",text,new Date().toLocaleTimeString([],{hour:"numeric",minute:"2-digit"}));if(reply)x.reply=preview(reply);if(file)x.file=file;c.messages.push(x);c.at=Date.now();c.archived=false}
+    reply=editing=file=null;input.value="";$("#chatFile").value="";setContext();done();body.scrollTop=body.scrollHeight;
+  });
+  search.addEventListener("input",renderList);
+  const dlg=el("div","modal-backdrop");dlg.innerHTML='<div class="modal" role="dialog" aria-modal="true" aria-label="New chat"><h3>New chat</h3><label class="pf">Username for a direct chat, or a group name<input id="ncName" maxlength="40"></label><label class="pf">Usernames of group members, separated by commas (leave empty for a direct chat)<input id="ncMembers"></label><p id="ncMsg" role="alert"></p><div class="modal-footer"><button class="secondary-btn" id="ncCancel">Cancel</button><button class="primary-btn" id="ncCreate">Start chat</button></div></div>';
+  document.body.append(dlg);
+  $("#newMessage").addEventListener("click",()=>{$("#ncName").value=$("#ncMembers").value="";$("#ncMsg").textContent="";dlg.classList.add("open");$("#ncName").focus()});
+  $("#ncCancel").onclick=()=>dlg.classList.remove("open");
+  document.addEventListener("keydown",e=>{if(e.key==="Escape")dlg.classList.remove("open")});
+  $("#ncCreate").onclick=()=>{
+    const name=$("#ncName").value.trim(),group=$("#ncMembers").value.split(",").map(x=>x.trim()).filter(Boolean);
+    if(!name)return $("#ncMsg").textContent="Enter a name.";
+    if(real()){$("#ncMsg").textContent="Starting chat...";window.NOVA_API.createChat(name,group).then(id=>{dlg.classList.remove("open");search.value="";showArchived=false;if(chats[id])openChat(id);else pending=id}).catch(er=>$("#ncMsg").textContent=er.message);return}
+    const id="c"+Date.now();chats[id]={name,messages:[],at:Date.now()};if(group.length)chats[id].group=group;
+    showArchived=false;search.value="";dlg.classList.remove("open");openChat(id);
+  };
+  window.addEventListener("nova-convos",e=>{
+    const old=chats,next={};
+    e.detail.forEach(c=>{const f=flags[c.id]||{};next[c.id]={other:c.other,name:c.name,group:c.group,unread:c.unread,messages:old[c.id]?.messages||[],at:c.at,pinned:f.pinned,archived:f.archived,preview:c.lastText}});
+    chats=next;if(current&&!chats[current]){current=null;root.classList.remove("open")}
+    if(pending&&chats[pending]){const p=pending;pending=null;openChat(p);return}
+    renderList();if(current)renderChat();
+  });
+  window.addEventListener("nova-messages",e=>{
+    const{id,messages}=e.detail,c=chats[id];if(!c)return;c.messages=messages;
+    if(id===current){const near=body.scrollHeight-body.scrollTop-body.clientHeight<140;renderChat();if(near)body.scrollTop=body.scrollHeight;window.NOVA_API.markRead(id)}
+    renderList();
+  });
+  renderList();renderChat();
+  const RK="nova-circles",RANK={owner:4,admin:3,moderator:2,member:1};
+  const mem=(n,r)=>({name:n,role:r});
+  const ch=n=>({id:"h"+n+Math.random().toString(36).slice(2,6),name:n,msgs:[]});
+  let ci={sel:null,list:[
+    {id:"g",name:"Gaming Circle",desc:"Find teammates, share strategies and organize your next match.",priv:false,joined:true,me:"member",members:[mem("Sam Kim","owner"),mem("Jamie Lee","member")],channels:[ch("general"),ch("scrims")],ann:[],events:[]},
+    {id:"d",name:"Design Lab",desc:"A space for creative minds to share ideas and get inspired.",priv:false,joined:true,me:"moderator",members:[mem("Jamie Lee","owner"),mem("Alex Morgan","member")],channels:[ch("general")],ann:[],events:[]},
+    {id:"t",name:"Tech & Build",desc:"Developers learning, building and sharing what they make.",priv:false,joined:false,me:"member",members:[mem("Alex Morgan","owner")],channels:[ch("general")],ann:[],events:[]},
+    {id:"f",name:"Close Friends",desc:"Your private space for the people closest to you.",priv:true,joined:true,me:"owner",members:[mem("Alex Morgan","member")],channels:[ch("general")],ann:[],events:[]}
+  ]};
+  try{ci=JSON.parse(localStorage.getItem(RK))||ci}catch{}
+  const cv=$("#view-circles"),head=$(".page-heading",cv),box=document.createElement("div");$(".content-grid",cv).replaceWith(box);
+  let ctab="Channels",cch=null;
+  const e2=(t,c,x)=>{const n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n};
+  const b2=(x,fn,c)=>{const n=e2("button",c||"post-action",x);n.type="button";n.onclick=fn;return n};
+  const rk=c=>RANK[c.me],can=(c,min)=>rk(c)>=RANK[min];
+  const nm=m=>m.name==="me"?$("#profileName").textContent:m.name;
+  const realC=()=>!!window.NOVA_API?.circlesReady?.();
+  function csave(){if(realC())return;try{localStorage.setItem(RK,JSON.stringify(ci))}catch{alert("Browser storage is full.")}}
+  const upd=()=>{csave();drawC()};
+  function field(label,tag,val){const l=e2("label","pf",label),i=e2(tag);i.value=val||"";l.append(i);return[l,i]}
+  function drawC(){
+    box.replaceChildren();const c=ci.list.find(x=>x.id===ci.sel);
+    head.hidden=!!c;if(!c)return clist();if(realC())window.NOVA_API.openCircle(c.id);
+    const top=e2("div","post-head");top.append(b2("‹ Circles",()=>{ci.sel=null;drawC()}),e2("div","post-author"));
+    top.lastChild.append(e2("strong",null,c.name+(c.priv?" 🔒":"")),e2("span",null,(c.count??c.members.length+1)+" members · You: "+c.me));box.append(top,e2("p",null,c.desc));
+    const t=e2("div","mo-row");["Channels","Members","Announcements","Events","Settings"].forEach(n=>{const x=b2(n,()=>{ctab=n;drawC()});if(n===ctab)x.classList.add("on");t.append(x)});box.append(t);
+    ({Channels:chans,Members:members,Announcements:anns,Events:evts,Settings:sets})[ctab](c);
+  }
+  function clist(){
+    [["Your circles",x=>x.joined],["Discover circles",x=>!x.joined&&!x.priv]].forEach(([h,f])=>{
+      const items=ci.list.filter(f);box.append(e2("h3",null,h));
+      if(!items.length)box.append(e2("p","chat-empty","Nothing here."));
+      const g=e2("div","content-grid");items.forEach(c=>{const card=e2("article","feature-card");card.append(e2("h3",null,c.name),e2("p",null,c.desc),e2("span","online-pill",(c.count??c.members.length+(c.joined?1:0))+" members"+(c.priv?" · Private":"")));
+        card.append(c.joined?b2("Open",()=>{ci.sel=c.id;ctab="Channels";cch=null;drawC()}):b2("Join",()=>{if(realC()){window.NOVA_API.join(c).catch(er=>alert(er.message));return}c.joined=true;c.me="member";upd()}));g.append(card)});box.append(g)});
+  }
+  function chans(c){
+    const row=e2("div","mo-row");c.channels.forEach(h=>{const x=b2("# "+h.name,()=>{cch=h.id;drawC()});if((cch||c.channels[0].id)===h.id)x.classList.add("on");row.append(x)});
+    if(can(c,"admin"))row.append(b2("+ Channel",()=>{const[l,i]=field("Channel name","input");const f=e2("form","chat-compose");f.append(l,b2("Add",()=>{},"secondary-btn"));f.onsubmit=ev=>{ev.preventDefault();const n=i.value.trim().toLowerCase().replace(/[^a-z0-9-]+/g,"-").replace(/^-|-$/g,"");if(!n||c.channels.some(z=>z.name===n))return i.setCustomValidity("Pick a unique name");if(realC()){window.NOVA_API.addChannel(c,n).catch(er=>alert(er.message));return}c.channels.push(ch(n));upd()};box.append(f);i.focus()}));
+    box.append(row);const h=c.channels.find(z=>z.id===cch)||c.channels[0];if(realC())window.NOVA_API.watchChannel(c.id,h.id);
+    if(!h.msgs.length)box.append(e2("p","chat-empty","No messages in #"+h.name+" yet."));
+    h.msgs.forEach((x,i)=>{const p=e2("p","comment",(x.who==="me"?nm({name:"me"}):x.who)+": "+x.text);if(x.who==="me"||can(c,"moderator"))p.append(b2("Delete",()=>{if(realC()){window.NOVA_API.delMsg(c.id,h.id,x.id).catch(er=>alert(er.message));return}h.msgs.splice(i,1);upd()}));box.append(p)});
+    const f=e2("form","chat-compose"),i=e2("input");i.placeholder="Message #"+h.name;i.maxLength=300;f.append(i,b2("Send",()=>{},"secondary-btn"));
+    f.onsubmit=ev=>{ev.preventDefault();if(!i.value.trim())return;if(realC()){window.NOVA_API.sendMsg(c.id,h.id,i.value.trim()).catch(er=>alert(er.message));i.value="";return}h.msgs.push({who:"me",text:i.value.trim()});upd()};box.append(f);
+  }
+  function members(c){
+    const all=[mem("me",c.me),...c.members];
+    all.sort((a,b)=>RANK[b.role]-RANK[a.role]).forEach(m=>{
+      const p=e2("p","comment",nm(m)+" · "+m.role);
+      if(m.name!=="me"){
+        if(c.me==="owner"&&m.role!=="owner")["member","moderator","admin"].filter(r=>r!==m.role).forEach(r=>p.append(b2("Make "+r,()=>{if(realC()){window.NOVA_API.setRole(c.id,m.uid,r).catch(er=>alert(er.message));return}m.role=r;upd()})));
+        if(RANK[c.me]>RANK[m.role]&&can(c,"moderator"))p.append(b2("Remove",()=>{if(confirm("Remove "+m.name+"?")){if(realC()){window.NOVA_API.removeMember(c.id,m.uid).catch(er=>alert(er.message));return}c.members=c.members.filter(z=>z!==m);upd()}}));
+      }box.append(p)});
+    if(can(c,"admin")){const[l,i]=field(realC()?"Add member by username":"Add member by name","input"),f=e2("form","chat-compose");f.append(l,b2("Add",()=>{},"secondary-btn"));f.onsubmit=ev=>{ev.preventDefault();const n=i.value.trim();if(n){if(realC()){window.NOVA_API.addMember(c,n).then(()=>i.value="").catch(er=>alert(er.message));return}c.members.push(mem(n,"member"));upd()}};box.append(f)}
+    box.append(e2("p","chat-empty","Roles are shown and applied in this preview only. Real enforcement needs backend rules."));
+  }
+  function anns(c){
+    if(!c.ann.length)box.append(e2("p","chat-empty","No announcements."));
+    c.ann.forEach((x,i)=>{const p=e2("p","comment",x);if(can(c,"admin"))p.append(b2("Delete",()=>{if(realC()){window.NOVA_API.patchCircle(c.id,{ann:c.ann.filter((_,j)=>j!==i)}).catch(er=>alert(er.message));return}c.ann.splice(i,1);upd()}));box.append(p)});
+    if(can(c,"admin")){const[l,i]=field("New announcement","input"),f=e2("form","chat-compose");f.append(l,b2("Post",()=>{},"secondary-btn"));f.onsubmit=ev=>{ev.preventDefault();if(i.value.trim()){if(realC()){window.NOVA_API.patchCircle(c.id,{ann:[i.value.trim().slice(0,200),...c.ann].slice(0,20)}).then(()=>i.value="").catch(er=>alert(er.message));return}c.ann.unshift(i.value.trim());upd()}};box.append(f)}
+  }
+  function evts(c){
+    if(!c.events.length)box.append(e2("p","chat-empty","No events planned."));
+    c.events.forEach((x,i)=>{const p=e2("p","comment",x.title+" · "+x.date+" · "+(x.going?"You're going":"Not going"));p.append(b2(x.going?"Cancel RSVP":"RSVP",()=>{if(realC()){window.NOVA_API.rsvp(c.id,x.id,!x.going).catch(er=>alert(er.message));return}x.going=!x.going;upd()}));if(can(c,"moderator"))p.append(b2("Delete",()=>{if(realC()){window.NOVA_API.patchCircle(c.id,{events:c.events.filter((_,j)=>j!==i).map(({id,title,date})=>({id,title,date}))}).catch(er=>alert(er.message));return}c.events.splice(i,1);upd()}));box.append(p)});
+    if(can(c,"moderator")){const[l,i]=field("Event title","input"),[l2,d]=field("Date and time","input"),f=e2("form","chat-compose");d.type="datetime-local";f.append(l,l2,b2("Create",()=>{},"secondary-btn"));f.onsubmit=ev=>{ev.preventDefault();if(i.value.trim()&&d.value){if(realC()){window.NOVA_API.patchCircle(c.id,{events:[...c.events.map(({id,title,date})=>({id,title,date})),{id:"e"+Date.now(),title:i.value.trim().slice(0,60),date:d.value.replace("T"," ")}]}).catch(er=>alert(er.message));return}c.events.push({title:i.value.trim(),date:d.value.replace("T"," "),going:true});upd()}};box.append(f)}
+  }
+  function sets(c){
+    if(c.me==="owner"){const[l,n]=field("Name","input",c.name),[l2,d]=field("Description","textarea",c.desc),[l3,p]=field("Privacy","select");p.innerHTML="<option value=0>Public</option><option value=1>Private</option>";p.value=c.priv?1:0;
+      box.append(l,l2,l3,b2("Save",()=>{if(n.value.trim().length<2)return alert("Name is too short.");if(realC()){window.NOVA_API.patchCircle(c.id,{name:n.value.trim(),desc:d.value.trim().slice(0,160),priv:p.value==="1"}).then(()=>alert("Saved.")).catch(er=>alert(er.message));return}c.name=n.value.trim();c.desc=d.value.trim();c.priv=p.value==="1";upd()},"primary-btn"),b2("Delete circle",()=>{if(confirm("Delete "+c.name+"? This can't be undone.")){if(realC()){window.NOVA_API.deleteCircle(c).then(()=>{ci.sel=null}).catch(er=>alert(er.message));return}ci.list=ci.list.filter(z=>z!==c);ci.sel=null;upd()}},"secondary-btn"))}
+    else box.append(b2("Leave circle",()=>{if(confirm("Leave "+c.name+"?")){if(realC()){ci.sel=null;window.NOVA_API.leave(c).catch(er=>alert(er.message));return}c.joined=false;c.me="member";ci.sel=null;upd()}},"secondary-btn"));
+  }
+  const cd=e2("div","modal-backdrop");cd.innerHTML='<div class="modal" role="dialog" aria-modal="true" aria-label="Create circle"><h3>Create circle</h3><label class="pf">Name<input id="ccName" maxlength="40"></label><label class="pf">Description<textarea id="ccDesc" maxlength="160"></textarea></label><label class="pf">Privacy<select id="ccPriv"><option value="0">Public</option><option value="1">Private</option></select></label><p id="ccMsg" role="alert"></p><div class="modal-footer"><button class="secondary-btn" id="ccCancel">Cancel</button><button class="primary-btn" id="ccGo">Create</button></div></div>';document.body.append(cd);
+  $("#createCircle").addEventListener("click",()=>{$("#ccName").value=$("#ccDesc").value="";$("#ccMsg").textContent="";cd.classList.add("open");$("#ccName").focus()});
+  $("#ccCancel").onclick=()=>cd.classList.remove("open");document.addEventListener("keydown",e=>{if(e.key==="Escape")cd.classList.remove("open")});
+  $("#ccGo").onclick=()=>{const n=$("#ccName").value.trim();if(n.length<2)return $("#ccMsg").textContent="Name needs at least 2 characters.";if(ci.list.some(c=>c.name.toLowerCase()===n.toLowerCase()))return $("#ccMsg").textContent="You already have a circle with that name.";
+    if(realC()){$("#ccMsg").textContent="Creating...";window.NOVA_API.createCircle({name:n,desc:$("#ccDesc").value.trim(),priv:$("#ccPriv").value==="1"}).then(id=>{ci.sel=id;ctab="Channels";cch=null;cd.classList.remove("open");drawC()}).catch(er=>$("#ccMsg").textContent=er.message);return}
+    const c={id:"c"+Date.now(),name:n,desc:$("#ccDesc").value.trim()||"A new circle.",priv:$("#ccPriv").value==="1",joined:true,me:"owner",members:[],channels:[ch("general")],ann:[],events:[]};ci.list.unshift(c);ci.sel=c.id;ctab="Channels";cch=null;cd.classList.remove("open");upd()};
+  window.addEventListener("nova-circles",e=>{ci.list=e.detail;drawC();if(typeof drawD==="function")drawD()});
+  drawC();
+  const NK="nova-notes-read";let seen=[];try{seen=JSON.parse(localStorage.getItem(NK))||[]}catch{}
+  const x3=(t,c,x)=>{const n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n};
+  const x4=(x,fn,c)=>{const n=x3("button",c||"post-action",x);n.type="button";n.onclick=fn;return n};
+  function msgPerson(name,p){if(real()&&p?.real){window.NOVA_API.createChat(p.u,[]).then(id=>{showView("connect");showArchived=false;search.value="";if(chats[id])openChat(id);else pending=id}).catch(er=>alert(er.message));return}if(real()){alert("Those are sample profiles. Use New chat with a real member's username.");return}let k=Object.keys(chats).find(i=>chats[i].name===name);if(!k){k="c"+Date.now();chats[k]={name,messages:[],at:Date.now()};save()}showView("connect");showArchived=false;search.value="";openChat(k)}
+  function notes(){
+    const out=[],go=(v,fn)=>()=>{closeN();showView(v);fn&&fn()};
+    Object.entries(chats).forEach(([k,c])=>{if(c.unread)out.push({id:"chat:"+k+":"+c.unread,text:c.unread+" unread in "+c.name,go:go("connect",()=>openChat(k))})});
+    mo.posts.filter(p=>p.mine&&p.comments.length).forEach(p=>out.push({id:"cm:"+p.id+":"+p.comments.length,text:p.comments.length+" comment"+(p.comments.length>1?"s":"")+" on your moment: "+p.text.slice(0,40),go:go("moments")}));
+    ci.list.filter(c=>c.joined).forEach(c=>{
+      c.ann.forEach(a=>out.push({id:"an:"+c.id+":"+a,text:c.name+" announcement: "+a,go:go("circles",()=>{ci.sel=c.id;ctab="Announcements";drawC()})}));
+      c.events.filter(e=>e.going).forEach(e=>out.push({id:"ev:"+c.id+":"+e.title+e.date,text:"Event in "+c.name+": "+e.title+" ("+e.date+")",go:go("circles",()=>{ci.sel=c.id;ctab="Events";drawC()})}))});
+    return out;
+  }
+  const nd=document.querySelector(".notification-dot"),np=x3("div","modal-backdrop");np.innerHTML='<div class="modal" role="dialog" aria-modal="true" aria-label="Notifications" style="max-height:80vh;overflow:auto"><div class="modal-head"><h3>Notifications</h3><button class="icon-btn" id="nClose" aria-label="Close"><svg><use href="#i-close"/></svg></button></div><div id="nList"></div></div>';document.body.append(np);
+  function dot(){const u=notes().filter(n=>!seen.includes(n.id)).length;nd.style.display=u?"":"none";return u}
+  function drawN(){
+    const L=$("#nList"),all=notes();L.replaceChildren();
+    if(!all.length)L.append(x3("p","chat-empty","You're all caught up."));
+    all.forEach(n=>{const r=x3("div","post-head"),u=!seen.includes(n.id),t=x4((u?"● ":"")+n.text,()=>{if(u){seen.push(n.id);try{localStorage.setItem(NK,JSON.stringify(seen))}catch{}}n.go();dot()},"text-link");t.style.textAlign="left";r.append(t);L.append(r)});
+    if(all.some(n=>!seen.includes(n.id)))L.append(x4("Mark all read",()=>{seen=[...new Set([...seen,...all.map(n=>n.id)])];try{localStorage.setItem(NK,JSON.stringify(seen))}catch{}drawN();dot()},"secondary-btn"));
+    dot();
+  }
+  function closeN(){np.classList.remove("open")}
+  $("#notifications").addEventListener("click",()=>{drawN();np.classList.add("open");$("#nClose").focus()});
+  $("#nClose").onclick=closeN;np.addEventListener("click",e=>{if(e.target===np)closeN()});
+  document.addEventListener("keydown",e=>{if(e.key==="Escape"){closeN();gs.hidden=true}});
+  setInterval(dot,2000);dot();
+  // global search dropdown
+  const gi=$("#globalSearch"),gw=gi.parentElement,gs=x3("div","card");gw.style.position="relative";gs.hidden=true;gs.style.cssText="position:absolute;top:100%;left:0;right:0;z-index:60;padding:8px;max-height:60vh;overflow:auto;min-width:260px";gw.append(gs);
+  function gsearch(){
+    const q=gi.value.trim().toLowerCase();gs.replaceChildren();if(!q){gs.hidden=true;return}
+    const R=[],has=t=>(t||"").toLowerCase().includes(q);
+    ppl.filter(p=>has(p.n+" "+p.u)).forEach(p=>R.push(["Person",p.n,()=>{showView("discover");di.value=dq=p.n;drawD()}]));
+    ci.list.filter(c=>(!c.priv||c.joined)&&has(c.name+" "+c.desc)).forEach(c=>R.push(["Circle",c.name,()=>{showView("circles");if(c.joined){ci.sel=c.id;ctab="Channels";cch=null}drawC()}]));
+    Object.entries(chats).forEach(([k,c])=>{if(has(c.name)||c.messages.some(m=>!m.deleted&&has(m.text)))R.push(["Chat",c.name,()=>{showView("connect");openChat(k)}])});
+    mo.posts.filter(p=>!p.hidden&&has(p.text)).forEach(p=>R.push(["Moment",p.text.slice(0,50),()=>showView("moments")]));
+    if(!R.length)gs.append(x3("p","chat-empty","No results. Press Enter to search Discover."));
+    R.slice(0,8).forEach(([k,t,fn])=>{const b=x4(k+" · "+t,()=>{gs.hidden=true;gi.value="";fn()},"text-link");b.style.cssText="display:block;text-align:left;width:100%";gs.append(b)});
+    gs.hidden=false;
+  }
+  gi.addEventListener("input",gsearch);gi.addEventListener("keydown",e=>{if(e.key==="Enter")gs.hidden=true});
+  document.addEventListener("click",e=>{if(!gw.contains(e.target))gs.hidden=true});
+  $("#activityMore").addEventListener("click",()=>showView("connect"));
+  const PK="nova-follow",ppl=[
+    {n:"Alex Morgan",u:"alexmorgan",t:["design","startups","music"]},{n:"Jamie Lee",u:"jamielee",t:["design","art","photography"]},
+    {n:"Sam Kim",u:"samkim",t:["gaming","esports","tech"]},{n:"Riley Cruz",u:"rileycruz",t:["tech","coding","gaming"]},
+    {n:"Mika Tan",u:"mikatan",t:["art","photography","travel"]},{n:"Dev Patel",u:"devpatel",t:["coding","startups","tech"]}];
+  let fol=[];try{fol=JSON.parse(localStorage.getItem(PK))||[]}catch{}
+  const fol0=[...fol];
+  let dq="",df="All",dint=null;
+  const realD=()=>!!window.NOVA_API?.discoverReady?.();
+  const DEFTAGS=["design","gaming","tech","art","music","coding","photography","travel"],rp={results:[],sugg:[],key:"",t:null,st:0};
+  const dv=$("#view-discover"),dbox=document.createElement("div");$(".section-head",dv).remove();$(".content-grid",dv).replaceWith(dbox);
+  const d1=(t,c,x)=>{const n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n};
+  const d2=(x,fn,c)=>{const n=d1("button",c||"post-action",x);n.type="button";n.onclick=fn;return n};
+  const fsave=()=>{if(realD())return;try{localStorage.setItem(PK,JSON.stringify(fol))}catch{}};
+  const toggleF=p=>{if(realD()){window.NOVA_API.follow(p,!fol.includes(p.u)).catch(er=>alert(er.message));return}fol=fol.includes(p.u)?fol.filter(x=>x!==p.u):[...fol,p.u];fsave();drawD()};
+  const sect=(h,items,empty)=>{dbox.append(d1("h3",null,h));if(!items.length)dbox.append(d1("p","chat-empty",empty));items.forEach(i=>dbox.append(i))};
+  function pcard(p){const c=d1("article","card feed-card"),h=d1("div","post-head"),w=d1("div","post-author");w.append(d1("strong",null,p.n),d1("span",null,"@"+p.u+" · "+p.t.join(", ")));
+    h.append(d1("div","avatar blue",p.n.split(" ").map(x=>x[0]).join("")),w,d2("Message",()=>msgPerson(p.n,p)),...(p.real?[d2("Block",()=>{if(confirm("Block @"+p.u+"?"))window.NOVA_API.block({uid:p.uid,u:p.u,name:p.n}).then(()=>{rp.results=rp.results.filter(x=>x.uid!==p.uid);rp.sugg=rp.sugg.filter(x=>x.uid!==p.uid);drawD()}).catch(er=>alert(er.message))})]:[]),d2(fol.includes(p.u)?"Following":"Follow",()=>toggleF(p)));c.append(h);return c}
+  function ccard(c){const k=d1("article","card feed-card"),h=d1("div","post-head"),w=d1("div","post-author");w.append(d1("strong",null,c.name),d1("span",null,c.desc));
+    h.append(w,c.joined?d2("Open",()=>{ci.sel=c.id;ctab="Channels";cch=null;drawC();showView("circles")}):d2("Join",()=>{if(realC()){window.NOVA_API.join(c).catch(er=>alert(er.message));return}c.joined=true;c.me="member";csave();drawC();drawD()}));k.append(h);return k}
+  function qcard(p){const k=d1("article","card feed-card"),h=d1("div","post-head"),w=d1("div","post-author");w.append(d1("strong",null,p.mine?$("#profileName").textContent:p.name),d1("span",null,ago(p.at)));h.append(w);k.append(h,d1("p","post-copy",p.text),d2("Open in Moments",()=>showView("moments")));return k}
+  const myInt=()=>(me.int||"").split(",").map(x=>x.trim().toLowerCase()).filter(Boolean).slice(0,5);
+  const sortRec=a=>{if(!realD())return a;const ints=myInt(),sc=c=>ints.filter(t=>(c.name+" "+c.desc).toLowerCase().includes(t)).length;return [...a].sort((x,y)=>sc(y)-sc(x)||y.count-x.count)};
+  function drawD(){
+    if(realD()){
+      const key=dq.replace(/^@/,"")+"|"+(dint||"");
+      if(key!==rp.key){rp.key=key;clearTimeout(rp.t);rp.t=setTimeout(()=>window.NOVA_API.searchPeople(dq,dint).then(r=>{if(rp.key===key){rp.results=r;drawD()}}).catch(er=>alert(er.message)),300)}
+      if(Date.now()-rp.st>6e4){rp.st=Date.now();window.NOVA_API.suggestPeople(myInt()).then(r=>{rp.sugg=r.filter(p=>!fol.includes(p.u));drawD()}).catch(()=>{})}
+    }
+    dbox.replaceChildren();const q=dq.toLowerCase().replace(/^@/,""),has=(...x)=>x.join(" ").toLowerCase().includes(q);
+    const tags=realD()?[...new Set([...myInt(),...DEFTAGS])].slice(0,10):[...new Set(ppl.flatMap(p=>p.t))],row=d1("div","mo-row");
+    tags.forEach(t=>{const x=d2("#"+t,()=>{dint=dint===t?null:t;drawD()});if(dint===t)x.classList.add("on");row.append(x)});
+    const fr=d1("div","mo-row");["All","People","Circles","Posts"].forEach(t=>{const x=d2(t,()=>{df=t;drawD()});if(df===t)x.classList.add("on");fr.append(x)});dbox.append(fr,row);
+    const show=t=>df==="All"||df===t,ip=p=>realD()||!dint||p.t.includes(dint);
+    const pool=mo.posts.filter(p=>!p.hidden&&!p.savedOnly&&(!p.mine||p.audience==="Public"));
+    const circ=ci.list.filter(c=>!c.priv||c.joined);
+    if(q||dint){
+      const P=(realD()?rp.results:ppl).filter(p=>ip(p)&&has(p.n,p.u,p.t.join(" "))),C=circ.filter(c=>!dint&&has(c.name,c.desc)),Q=dint?[]:pool.filter(p=>has(p.text));
+      if(show("People"))sect("People",P.map(pcard),"No people match.");
+      if(show("Circles"))sect("Circles",C.map(ccard),"No circles match.");
+      if(show("Posts"))sect("Posts",Q.map(qcard),"No posts match.");return}
+    if(show("People"))sect("Suggested people",(realD()?rp.sugg:ppl.filter(p=>!fol0.includes(p.u))).slice(0,realD()?5:3).map(pcard),"You're following everyone here.");
+    if(show("Circles"))sect("Recommended circles",sortRec(circ.filter(c=>!c.joined)).map(ccard),"You've joined every circle.");
+    if(show("Posts"))sect("Popular discussions",[...pool].sort((a,b)=>realD()?(b.likes||0)-(a.likes||0):b.comments.length-a.comments.length).slice(0,3).map(qcard),"No public posts yet.");
+  }
+  const di=$("#discoverInput");di.addEventListener("input",()=>{dq=di.value.trim();drawD()});
+  $("#discoverBtn").addEventListener("click",()=>{dq=di.value.trim();drawD()});
+  $("#globalSearch").addEventListener("keydown",e=>{if(e.key==="Enter"){di.value=dq=e.target.value.trim();showView("discover");drawD()}});
+  $$('[data-view="discover"]').forEach(b=>b.addEventListener("click",drawD));
+  window.addEventListener("nova-following",e=>{fol=e.detail;drawD()});
+  drawD();
+  $("#editProfileSetting").addEventListener("click",()=>$("#editProfile").click());
+  const profileModal=$("#profileModal");
+  const KEY="nova-profile";
+  const defaults={int:"",vis:"public",name:$("#profileName").textContent,user:"cedric",bio:$("#profileBio").textContent,loc:"",site:"",color:"#9885ff",avatar:"",cover:""};
+  let me={...defaults};
+  try{me={...me,...JSON.parse(localStorage.getItem(KEY))}}catch{}
+  let draft={};
+  const extra=document.createElement("p");extra.className="profile-extra";$("#profileBio").after(extra);
+  const initials=n=>n.trim().split(/\s+/).map(w=>w[0]).filter(Boolean).filter((c,i,a)=>i===0||i===a.length-1).join("").toUpperCase();
+  const bg=(el,url,fallback)=>{el.style.background=url?`center/cover url("${url}")`:fallback};
+  function paintAvatars(){
+    $$(".avatar").forEach(a=>{if(a.textContent.trim()==="CC")a.dataset.me="1"});
+    $$("[data-me]").forEach(a=>{const t=me.avatar?"":initials(me.name);if(a.textContent!==t)a.textContent=t;bg(a,me.avatar,me.color)});
+  }
+  function paint(){
+    $("#profileName").textContent=me.name;$("#profileHandle").textContent="@"+me.user;$("#profileBio").textContent=me.bio;
+    $(".user-mini-info strong").textContent=me.name;
+    bg($(".profile-cover"),me.cover,`linear-gradient(120deg,${me.color},#6b9eff)`);
+    extra.textContent=me.loc;
+    if(me.site){const a=document.createElement("a");a.href=me.site;a.textContent=me.site;a.target="_blank";a.rel="noopener noreferrer";extra.append(me.loc?" | ":"",a)}
+    paintAvatars();
+  }
+  const fields={editName:"name",editUser:"user",editBio:"bio",editLoc:"loc",editSite:"site",editColor:"color",editVis:"vis",editInt:"int"};
+  const say=t=>$("#pfMsg").textContent=t;
+  function openProfile(){draft={avatar:me.avatar,cover:me.cover};for(const id in fields)$("#"+id).value=me[fields[id]];$("#editAvatar").value=$("#editCover").value="";say("");profileModal.classList.add("open");$("#editName").focus()}
+  function closeProfile(){profileModal.classList.remove("open")}
+  function readImage(input,key,max){
+    input.addEventListener("change",()=>{
+      const file=input.files[0];if(!file)return;
+      const img=new Image(),url=URL.createObjectURL(file),target=draft;
+      img.onload=()=>{const r=Math.min(1,max/Math.max(img.width,img.height)),c=document.createElement("canvas");c.width=img.width*r;c.height=img.height*r;c.getContext("2d").drawImage(img,0,0,c.width,c.height);target[key]=c.toDataURL("image/jpeg",.78);URL.revokeObjectURL(url);say("Photo ready. Save to apply.")};
+      img.onerror=()=>say("That file couldn't be read. Choose a JPG or PNG.");
+      img.src=url;
+    });
+  }
+  readImage($("#editAvatar"),"avatar",256);readImage($("#editCover"),"cover",1000);
+  $("#clearPhotos").addEventListener("click",()=>{draft.avatar=draft.cover="";$("#editAvatar").value=$("#editCover").value="";say("Photos will be removed when you save.")});
+  $("#editProfile").addEventListener("click",openProfile);$("#editProfileSetting").addEventListener("click",openProfile);
+  $("#closeProfileModal").addEventListener("click",closeProfile);$("#cancelProfile").addEventListener("click",closeProfile);
+  $("#saveProfile").addEventListener("click",async()=>{
+    const next={...me,...draft};for(const id in fields)next[fields[id]]=$("#"+id).value.trim();
+    next.user=next.user.toLowerCase().replace(/^@/,"");
+    if(next.name.length<2)return say("Display name needs at least 2 characters.");
+    if(!/^(?!.*[._]{2})[a-z0-9][a-z0-9._]{1,18}[a-z0-9]$/.test(next.user))return say("Username: 3–20 letters, numbers, dots or underscores. Start and end with a letter or number, no doubled symbols.");
+    if(["admin","nova","support","moderator"].includes(next.user))return say("That username is reserved.");
+    if(next.site){try{const u=new URL(/^https?:\/\//i.test(next.site)?next.site:"https://"+next.site);next.site=u.href}catch{return say("Enter a valid website address.")}}
+    if(window.NOVA_API?.ready()){say("Saving to your account...");try{await window.NOVA_API.saveProfile(next,me.user)}catch(err){return say(err.message||"Couldn't save to your account.")}}
+    try{localStorage.setItem(KEY,JSON.stringify(next))}catch{return say("Browser storage is full or blocked. Try smaller photos.")}
+    me=next;paint();closeProfile();
+  });
+  window.addEventListener("nova-profile",e=>{me={...me,...e.detail};try{localStorage.setItem(KEY,JSON.stringify(me))}catch{}paint()});
+  paint();
+  new MutationObserver(paintAvatars).observe($(".main"),{childList:true,subtree:true});
+  profileModal.addEventListener("click",e=>{if(e.target===profileModal)closeProfile()});
+  document.addEventListener("keydown",e=>{if(e.key==="Escape"){closePost();closeProfile()}});
+  renderChat("alex");
+
+  // ---- v1.0.0: smaller images (WebP where the browser can encode it) ----
+  (()=>{const td=HTMLCanvasElement.prototype.toDataURL;let ok=false;try{ok=td.call(document.createElement("canvas"),"image/webp").startsWith("data:image/webp")}catch{}
+    if(ok)HTMLCanvasElement.prototype.toDataURL=function(t,q){if(t===undefined||t==="image/jpeg"){const w=td.call(this,"image/webp",q);if(w.startsWith("data:image/webp"))return w}return td.call(this,t,q)}})();
+  window.addEventListener("offline",()=>toast("You're offline. Showing saved data; sending is paused."));
+  window.addEventListener("online",()=>toast("Back online."));
+
+  // ---- v1.0.0: legal pages ----
+  // Contact address shown in the Privacy Policy and Terms.
+  window.NOVA_CONTACT="moisesloveseverybody@gmail.com";
+  const LEGAL_DATE="21 December 2026";
+  const LEGAL={
+    privacy:["Privacy Policy",[
+      ["Who we are","NOVA is a social platform operated by NumeHash (numehash.com). This policy explains what information NOVA handles and the choices you have. Contact: "],
+      ["What we collect","Account: your email address and sign-in details, handled by Google Firebase Authentication. We never see your password. Profile: display name, username, bio, location, website, interests, profile and cover photos, and your visibility setting. Content: posts, stories, comments, reactions, messages, circle content and images you share. Social: who you follow, block, and which circles you belong to. Safety and operations: reports you file, timestamps used for rate limits, and error logs (error message, file name, browser type and your account ID, with no message or post content)."],
+      ["How we use it","To run NOVA: show your profile and content according to your settings, deliver messages, keep the service safe, limit abuse, review reports, and fix errors. NOVA is free, has no advertising, and we do not sell your information."],
+      ["Who can see what","Public profiles and public posts are visible to signed-in NOVA members. Private profiles are hidden from search and other members. Posts marked Only me are visible only to you. Messages are visible to the people in that conversation. Messages are not end-to-end encrypted, and authorized NOVA administrators with database access could technically read stored data. We only do so for safety, legal or technical reasons."],
+      ["Service providers","NOVA uses Google Firebase (Authentication and Firestore, with data stored in the Singapore region) and Vercel for hosting. These providers process data on our behalf and may log technical information such as IP addresses. If enabled, Google reCAPTCHA protects the service from abuse."],
+      ["Keeping and deleting data","You can edit your profile at any time. Settings lets you export your account data and delete your account. Deleting your account removes your profile, username, directory listing, posts, stories, saved items, follows and blocks. Messages you sent in conversations and circles may remain visible to other participants, and reports and error logs may be kept for safety."],
+      ["Your choices and rights","Use privacy settings, blocking, and the Who can message me control to manage your experience. Depending on where you live, data protection laws (including the Philippines' Data Privacy Act of 2012) may give you additional rights to access, correct or delete your data. Contact us to exercise them."],
+      ["Children","NOVA is for people aged 13 and over. We do not knowingly allow accounts for children under 13 and will delete any we find. If you are under 18, make sure a parent or guardian is comfortable with you using NOVA."],
+      ["Changes","We may update this policy and will change the date above when we do. If changes are significant we will tell you in the app."]]],
+    terms:["Terms of Service",[
+      ["Agreement","By creating an account or using NOVA you agree to these Terms and the Privacy Policy. If you do not agree, do not use NOVA."],
+      ["Who can use NOVA","You must be at least 13 years old, provide accurate information, and keep your sign-in details secure. You are responsible for activity on your account."],
+      ["Your content","You own what you post. You give NOVA a limited, non-exclusive licence to store, display and deliver your content so the service can work, including showing it to the audience you choose. Only post content you have the right to share."],
+      ["Acceptable use","Do not post or send anything illegal, hateful, harassing, threatening, sexually explicit, or that exploits or endangers children. Do not impersonate others, spam, scrape, spread malware, or try to bypass limits, blocks or security. Respect other members' privacy and boundaries."],
+      ["Moderation","Members can block and report content. We may remove content, limit features, or suspend or end accounts that break these Terms or put others at risk, with or without notice."],
+      ["The service","NOVA is provided free, as is, and may change, have bugs, or be unavailable. We do not guarantee that content will never be lost. Keep your own copies of anything important."],
+      ["Liability","To the extent permitted by law, NOVA and its operators are not liable for indirect or consequential losses, or for content posted by members. Nothing in these Terms limits rights you have under the law that cannot be limited."],
+      ["Ending your account","You can delete your account at any time in Settings. We may end the service or your access if needed."],
+      ["Governing law","These Terms are governed by the laws of the Republic of the Philippines."],
+      ["Changes and contact","We may update these Terms and will change the date above when we do. Continuing to use NOVA after changes means you accept them. Contact: "]]]
+  };
+  function showLegal(kind){
+    const [title,secs]=LEGAL[kind],d=document.createElement("div");d.className="modal-backdrop open";d.style.zIndex=2000;
+    const m=document.createElement("div");m.className="modal";m.style.cssText="max-height:85vh;overflow:auto";
+    const h=document.createElement("h3");h.textContent=title;const dt=document.createElement("p");dt.className="chat-empty";dt.textContent="Last updated: "+LEGAL_DATE;m.append(h,dt);
+    secs.forEach(([a,b],i)=>{const h4=document.createElement("strong");h4.textContent=a;const p=document.createElement("p");p.style.cssText="font-size:13px;line-height:1.5;margin:4px 0 12px";p.textContent=b;
+      if(b.endsWith("Contact: ")){const c=window.NOVA_CONTACT;if(c){const l=document.createElement("a");l.href="mailto:"+c;l.textContent=c;p.append(l)}else p.append("see numehash.com")}
+      m.append(h4,p)});
+    const x=document.createElement("button");x.className="secondary-btn";x.textContent="Close";const close=()=>d.remove();x.onclick=close;d.addEventListener("click",e=>{if(e.target===d)close()});
+    d.addEventListener("keydown",e=>{if(e.key==="Escape")close()});m.append(x);d.append(m);document.body.append(d);x.focus();
+  }
+  document.addEventListener("click",e=>{const a=e.target.closest("[data-legal]");if(a){e.preventDefault();showLegal(a.dataset.legal)}});
+  window.NOVA_LEGAL=showLegal;
+  // ---- polish: feedback, accessibility, data controls ----
+  const toastEl=document.createElement("div");toastEl.setAttribute("role","status");toastEl.setAttribute("aria-live","polite");toastEl.className="toast";document.body.append(toastEl);
+  let toastT;const toast=t=>{toastEl.textContent=t;toastEl.classList.add("show");clearTimeout(toastT);toastT=setTimeout(()=>toastEl.classList.remove("show"),3500)};
+  window.alert=toast;
+  window.addEventListener("error",()=>toast("Something went wrong. Your saved data is safe; try again or reload."));
+  window.addEventListener("unhandledrejection",()=>toast("Something went wrong. Please try again."));
+  try{const t=localStorage.getItem("nova-theme");if(t==="light"||t==="dark")setTheme(t)}catch{}
+  new MutationObserver(()=>{try{localStorage.setItem("nova-theme",document.documentElement.dataset.theme)}catch{}}).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+  // skip link and landmark
+  const mainEl=$(".main");mainEl.id="main";mainEl.tabIndex=-1;
+  const skip=document.createElement("a");skip.href="#main";skip.className="skip";skip.textContent="Skip to content";document.body.prepend(skip);
+  // modal focus management
+  const focusable='button,[href],input,select,textarea,[tabindex]:not([tabindex="-1"])';
+  const lastFocus=new WeakMap();
+  function watchModal(m){
+    if(m.dataset.watched)return;m.dataset.watched="1";
+    new MutationObserver(()=>{
+      if(m.classList.contains("open")){lastFocus.set(m,document.activeElement);setTimeout(()=>{if(!m.contains(document.activeElement))(m.querySelector(focusable)||m).focus()},30)}
+      else{const f=lastFocus.get(m);if(f&&document.contains(f))f.focus()}
+    }).observe(m,{attributes:true,attributeFilter:["class"]});
+    m.addEventListener("keydown",e=>{if(e.key!=="Tab"||!m.classList.contains("open"))return;
+      const f=[...m.querySelectorAll(focusable)].filter(x=>!x.disabled&&x.offsetParent);if(!f.length)return;
+      if(e.shiftKey&&document.activeElement===f[0]){e.preventDefault();f.at(-1).focus()}else if(!e.shiftKey&&document.activeElement===f.at(-1)){e.preventDefault();f[0].focus()}});
+  }
+  $$(".modal-backdrop").forEach(watchModal);
+  new MutationObserver(l=>l.forEach(r=>r.addedNodes.forEach(n=>{if(n.classList&&n.classList.contains("modal-backdrop"))watchModal(n)}))).observe(document.body,{childList:true});
+  // mobile search entry
+  const ms=document.createElement("button");ms.className="icon-btn mob-search";ms.setAttribute("aria-label","Search");ms.innerHTML='<svg><use href="#i-search"/></svg>';
+  ms.onclick=()=>{showView("discover");di.focus()};$(".top-actions").prepend(ms);
+  // data controls
+  const settings=$(".settings-list");
+  const sr=(t,d,b)=>{const r=document.createElement("div");r.className="setting-row";r.innerHTML='<div class="circle-icon"><svg><use href="#i-lock"/></svg></div><div><strong></strong><span></span></div>';r.querySelector("strong").textContent=t;r.querySelector("span").textContent=d;r.append(b);return r};
+  const novaKeys=()=>Object.keys(localStorage).filter(k=>k.startsWith("nova-"));
+  const exp=document.createElement("button");exp.textContent="Export";
+  exp.onclick=()=>{const o={};novaKeys().forEach(k=>{try{o[k]=JSON.parse(localStorage.getItem(k))}catch{o[k]=localStorage.getItem(k)}});
+    const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(o,null,2)],{type:"application/json"}));a.download="nova-data.json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);toast("Exported nova-data.json")};
+  const rst=document.createElement("button");rst.textContent="Reset";
+  rst.onclick=()=>{if(confirm("Erase all NOVA data on this device (profile, chats, moments, circles)? This can't be undone.")){novaKeys().forEach(k=>localStorage.removeItem(k));location.reload()}};
+  settings.append(sr("Export my data","Download everything NOVA stored on this device as JSON.",exp),sr("Reset local data","Erase the preview data stored in this browser.",rst));
+  [["Terms of Service","terms"],["Privacy Policy","privacy"]].forEach(([t,k])=>{const b=document.createElement("button");b.textContent="Read";b.onclick=()=>showLegal(k);settings.append(sr(t,"Last updated "+LEGAL_DATE+".",b))});
+
+})();
+</script>
+
+<script type="module">
+  // NOVA 1.0.0 — Firebase Authentication
+  // 1) Create a Firebase project and register a Web App.
+  // 2) Paste the Web App config below.
+  // 3) Enable Authentication > Sign-in method > Email/Password.
+  // 4) Add your deployed domain to Authentication > Settings > Authorized domains.
+  // Optional: paste your reCAPTCHA v3 site key (Firebase console > App Check) to turn on App Check.
+  const APP_CHECK_SITE_KEY = "";
+  const DEV = ["localhost", "127.0.0.1"].includes(location.hostname);
+  if (!DEV) document.querySelector(".auth-preview")?.remove();
+  const firebaseConfig = {
+    apiKey: "AIzaSyAcJGtEj01r5eSWZLikGCV7EXh_DPWsHBQ",
+    authDomain: "nova-6442b.firebaseapp.com",
+    projectId: "nova-6442b",
+    storageBucket: "nova-6442b.firebasestorage.app",
+    messagingSenderId: "20661858152",
+    appId: "1:20661858152:web:de8dbe39c36f6e265770dd"
+  };
+
+  const configured = !Object.values(firebaseConfig).some(value =>
+    typeof value !== "string" || value.startsWith("PASTE_") || !value
+  );
+
+  const screen = document.getElementById("authScreen");
+  const form = document.getElementById("authForm");
+  const message = document.getElementById("authMessage");
+  const submit = document.getElementById("authSubmit");
+  const nameField = document.getElementById("nameField");
+  const nameInput = document.getElementById("authName");
+  const emailInput = document.getElementById("authEmail");
+  const passwordInput = document.getElementById("authPassword");
+  const loginTab = document.getElementById("loginTab");
+  const registerTab = document.getElementById("registerTab");
+  const forgot = document.getElementById("forgotPassword");
+  let mode = "login";
+  let auth = null;
+  let firebaseFns = null;
+
+  function setMessage(text, kind = "") {
+    message.textContent = text;
+    message.className = "auth-message" + (kind ? " " + kind : "");
+  }
+  function setMode(next) {
+    mode = next;
+    const registering = mode === "register";
+    loginTab.classList.toggle("active", !registering);
+    registerTab.classList.toggle("active", registering);
+    nameField.classList.toggle("auth-hidden", !registering);
+    document.getElementById("consentField").classList.toggle("auth-hidden", !registering);
+    document.getElementById("authTitle").textContent = registering ? "Create your NOVA account." : "Welcome to NOVA.";
+    document.getElementById("authSubtitle").textContent = registering ? "Start building your connected world." : "Sign in to continue to your connected social space.";
+    submit.textContent = registering ? "Create account" : "Sign in";
+    forgot.style.display = registering ? "none" : "block";
+    passwordInput.autocomplete = registering ? "new-password" : "current-password";
+    setMessage("");
+  }
+  loginTab.addEventListener("click", () => setMode("login"));
+  registerTab.addEventListener("click", () => setMode("register"));
+  document.getElementById("continuePreview").addEventListener("click", () => screen.classList.remove("visible"));
+  document.getElementById("openAuth").addEventListener("click", () => {
+    screen.classList.add("visible");
+    setMode("login");
+  });
+
+  if (!configured) {
+    // Safe preview mode: no fake login is performed and no credentials are collected.
+    document.getElementById("openAuth").addEventListener("click", () => {
+      setMessage("Firebase isn't configured yet. Add your project's Web App config to enable real sign-in.", "error");
+    });
+  } else {
+    try {
+      const V = "13.5.1", base = `https://www.gstatic.com/firebasejs/${V}/`;
+      const [appSdk, authSdk, fsSdk] = await Promise.all([
+        import(base + "firebase-app.js"),
+        import(base + "firebase-auth.js"),
+        import(base + "firebase-firestore.js")
+      ]);
+      const app = appSdk.initializeApp(firebaseConfig);
+      if (APP_CHECK_SITE_KEY) {
+        try {
+          if (location.hostname === "localhost") self.FIREBASE_APPCHECK_DEBUG_TOKEN = true;
+          const ac = await import(base + "firebase-app-check.js");
+          ac.initializeAppCheck(app, { provider: new ac.ReCaptchaV3Provider(APP_CHECK_SITE_KEY), isTokenAutoRefreshEnabled: true });
+        } catch (e) { console.warn("App Check could not start", e); }
+      }
+      firebaseFns = authSdk;
+      auth = authSdk.getAuth(app);
+      let db;
+      try {
+        db = fsSdk.initializeFirestore(app, {
+          localCache: fsSdk.persistentLocalCache({ tabManager: fsSdk.persistentMultipleTabManager() }),
+          experimentalAutoDetectLongPolling: true
+        });
+      } catch (e) { console.warn("Offline cache unavailable", e); db = fsSdk.getFirestore(app); }
+      const { doc, getDoc, setDoc, deleteDoc, runTransaction, serverTimestamp } = fsSdk;
+      const coalesce = fn => { let t = null; return () => { if (t) return; t = setTimeout(() => { t = null; fn(); }, 50); }; };
+      window.NOVA_FB = { app, auth, db, fs: fsSdk };
+      let identityReady = false, msgPref = "everyone";
+      const USERNAME = /^[a-z0-9][a-z0-9._]{1,18}[a-z0-9]$/;
+      const explain = err => err?.code === "permission-denied"
+        ? "Not allowed. You may be sending too fast, blocked, or need to publish the latest firestore.rules."
+        : (err?.message || "Couldn't reach your account. Check your connection.");
+      const profileData = p => ({
+        displayName: p.name, username: p.user, bio: p.bio || "", location: p.loc || "", website: p.site || "",
+        color: p.color || "#9885ff", avatarURL: p.avatar || "", coverURL: p.cover || "",
+        interests: (p.int || "").split(",").map(x => x.trim().toLowerCase().slice(0, 20)).filter(Boolean).slice(0, 5),
+        privacy: { visibility: p.vis === "private" ? "private" : "public" }
+      });
+      const tok = t => (t || "").toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+      const keysFor = d => {
+        const set = new Set();
+        [...tok(d.username), ...tok(d.displayName), ...(d.interests || []).flatMap(tok)].forEach(t => { const t2 = t.slice(0, 12); for (let i = 2; i <= t2.length; i++) set.add(t2.slice(0, i)); });
+        return [...set].slice(0, 60);
+      };
+      const dirDoc = d => ({ uid: auth.currentUser.uid, displayName: d.displayName, username: d.username, bio: d.bio, interests: d.interests || [], dm: msgPref, keys: keysFor(d), updatedAt: serverTimestamp() });
+      const toLocal = d => ({
+        name: d.displayName, user: d.username, bio: d.bio, loc: d.location, site: d.website,
+        color: d.color, avatar: d.avatarURL, cover: d.coverURL, vis: d.privacy?.visibility || "public", int: (d.interests || []).join(", ")
+      });
+      async function loadIdentity(user) {
+        try {
+          const ref = doc(db, "users", user.uid);
+          const snap = await getDoc(ref);
+          if (snap.exists()) {
+            msgPref = snap.data().privacy?.messages || "everyone";
+            window.dispatchEvent(new CustomEvent("nova-profile", { detail: toLocal(snap.data()) }));
+            try {
+              const dd = await getDoc(doc(db, "directory", user.uid));
+              if (!dd.exists() && snap.data().privacy?.visibility === "public") await setDoc(doc(db, "directory", user.uid), dirDoc(snap.data()));
+            } catch {}
+          } else {
+            let seed = {};
+            try { seed = JSON.parse(localStorage.getItem("nova-profile")) || {}; } catch {}
+            const base = (user.email || "member").split("@")[0].toLowerCase().replace(/[^a-z0-9._]/g, "").replace(/^[._]+|[._]+$/g, "").padEnd(3, "x").slice(0, 15);
+            const wanted = USERNAME.test(seed.user || "") ? [seed.user] : [];
+            const candidates = [...wanted, base, ...Array.from({ length: 6 }, () => base + Math.floor(100 + Math.random() * 900))];
+            for (const cand of candidates) {
+              const p = { vis: "public", ...seed, name: seed.name || user.displayName || base, user: cand };
+              try {
+                await runTransaction(db, async tx => {
+                  const n = doc(db, "usernames", cand);
+                  if ((await tx.get(n)).exists()) throw new Error("taken");
+                  tx.set(n, { uid: user.uid });
+                  tx.set(ref, { ...profileData(p), createdAt: serverTimestamp(), updatedAt: serverTimestamp() });
+                  tx.set(doc(db, "directory", user.uid), dirDoc(profileData(p)));
+                });
+                window.dispatchEvent(new CustomEvent("nova-profile", { detail: p }));
+                break;
+              } catch (err) { if (err.message !== "taken") throw err; }
+            }
+          }
+          identityReady = true; startConnect(user);
+        } catch (err) { identityReady = false; alert(explain(err)); }
+      }
+      const { collection, query, where, orderBy, limitToLast, onSnapshot, writeBatch, updateDoc, deleteField } = fsSdk;
+      let msgLimit = 100, msgFull = false, connectOn = false, unsubC = null, unsubM = null, convs = {}, watching = null, msgCache = [], myUid = null;
+      const ms = t => t?.toMillis?.() ?? 0;
+      const infoOf = (c, uid) => c.participantsInfo?.[uid]?.name || "Member";
+      const titleOf = c => c.type === "group" ? (c.name || "Group") : infoOf(c, (c.participants || []).find(p => p !== myUid));
+      const emitConvs = coalesce(() => emitConvsNow());
+      function emitConvsNow() {
+        const detail = Object.entries(convs).filter(([, c]) => c.type === "group" || !isB(otherOf(c))).map(([id, c]) => ({
+          id, other: c.type === "group" ? undefined : { uid: otherOf(c), u: c.participantsInfo?.[otherOf(c)]?.username || "", name: infoOf(c, otherOf(c)) }, name: titleOf(c), at: ms(c.lastAt), lastText: c.lastFrom === myUid && c.lastText ? "You: " + c.lastText : c.lastText,
+          group: c.type === "group" ? c.participants.filter(p => p !== myUid).map(p => infoOf(c, p)) : undefined,
+          unread: c.lastFrom && c.lastFrom !== myUid && ms(c.lastAt) > ms(c.reads?.[myUid]) ? 1 : 0
+        }));
+        window.dispatchEvent(new CustomEvent("nova-convos", { detail }));
+      }
+      function emitMsgs() {
+        const c = convs[watching]; if (!c) return;
+        const others = (c.participants || []).filter(p => p !== myUid), direct = c.type !== "group";
+        const messages = msgCache.map(m => {
+          const mine = m.from === myUid, counts = {};
+          Object.values(m.reactions || {}).forEach(e => counts[e] = (counts[e] || 0) + 1);
+          const t = ms(m.createdAt);
+          return {
+            id: m.id, who: mine ? "me" : infoOf(c, m.from), text: m.deleted ? "" : m.text, deleted: !!m.deleted, edited: !!m.edited,
+            time: t ? new Date(t).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : "",
+            reply: m.replyText || "", file: m.imageURL ? { name: "image", data: m.imageURL } : undefined,
+            react: Object.entries(counts).map(([e, n]) => e + (n > 1 ? " " + n : "")).join("  "), myReact: m.reactions?.[myUid] || "",
+            seen: mine && direct && others[0] && ms(c.reads?.[others[0]]) >= t && t > 0
+          };
+        });
+        window.dispatchEvent(new CustomEvent("nova-messages", { detail: { id: watching, messages } }));
+      }
+      function startConnect(user) {
+        if (connectOn) return; connectOn = true; myUid = user.uid; startMoments(user); startCircles(user); startDiscover(); startSafety();
+        unsubC = onSnapshot(query(collection(db, "conversations"), where("participants", "array-contains", myUid)), snap => {
+          snap.docChanges().forEach(ch => {
+            const c = ch.doc.data();
+            if (ch.type === "modified" && c.lastFrom && c.lastFrom !== myUid && ch.doc.id !== watching && !ch.doc.metadata.hasPendingWrites) alert("New message from " + infoOf(c, c.lastFrom));
+          });
+          convs = {}; snap.forEach(d => convs[d.id] = d.data({ serverTimestamps: "estimate" }));
+          emitConvs(); if (watching) emitMsgs();
+        }, err => alert(explain(err)));
+      }
+      // ---- v1.0.0 safety: blocks, rate limits, reports ----
+      let blocksMap = new Map(), isAdmin = false;
+      const isB = uid => blocksMap.has(uid);
+      const otherOf = c => (c.participants || []).find(p => p !== myUid);
+      const ratePut = (b, kind) => b.set(doc(db, "rate", myUid), { [kind]: serverTimestamp() }, { merge: true });
+      const addLimited = (col, data, kind) => { const b = writeBatch(db); ratePut(b, kind || (col.path.includes("/channels/") ? "msg" : "post")); b.set(doc(col), data); return b.commit(); };
+      const { addDoc, limit, increment, Timestamp } = fsSdk;
+      let momentsOn = false, feed = [], mine = [], stories = [], likes = new Set(), savedMap = {}, ccache = {}, unsubCm = null;
+      const toPost = (id, d, priv, extra = {}) => ({
+        id, by: d.authorId, name: d.authorName, mine: d.authorId === myUid, priv, audience: priv ? "Only me" : "Public", text: d.text || "",
+        img: d.imageURL || undefined, repost: d.repostOf || "", at: ms(d.createdAt) || Date.now(), likes: d.likeCount || 0,
+        liked: likes.has(id), saved: !!savedMap[id], comments: ccache[id] || [], cc: ccache[id] ? ccache[id].length : null, ...extra
+      });
+      const emitPosts = coalesce(() => emitPostsNow());
+      let feedLimit = 50, feedFull = false, unsubFeed = null;
+      function subFeed() {
+        if (unsubFeed) unsubFeed();
+        unsubFeed = onSnapshot(query(collection(db, "posts"), orderBy("createdAt", "desc"), limit(feedLimit)), s => { feed = s.docs.map(d => ({ id: d.id, d: d.data({ serverTimestamps: "estimate" }) })); feedFull = s.size >= feedLimit; emitPosts(); }, e => alert(explain(e)));
+      }
+      function emitPostsNow() {
+        const seen = new Set(), posts = [];
+        [...feed.filter(x => !isB(x.d.authorId)).map(x => toPost(x.id, x.d, false)), ...mine.map(x => toPost(x.id, x.d, true))].forEach(p => { seen.add(p.id); posts.push(p); });
+        Object.entries(savedMap).forEach(([id, d]) => { if (!seen.has(id)) posts.push(toPost(id, d, false, { savedOnly: true, likes: 0, liked: false })); });
+        posts.sort((a, b) => b.at - a.at);
+        const st = stories.filter(x => ms(x.d.expiresAt) > Date.now() && !isB(x.d.authorId)).map(x => ({
+          id: x.id, by: x.d.authorId, name: x.d.authorName, mine: x.d.authorId === myUid, text: x.d.text || "", img: x.d.imageURL || undefined, at: ms(x.d.createdAt) || Date.now()
+        }));
+        window.dispatchEvent(new CustomEvent("nova-posts", { detail: { posts, stories: st } }));
+      }
+      function startMoments(user) {
+        if (momentsOn) return; momentsOn = true;
+        const bad = e => alert(explain(e)), snapOf = s => s.docs.map(d => ({ id: d.id, d: d.data({ serverTimestamps: "estimate" }) }));
+        subFeed();
+        onSnapshot(query(collection(db, "users", myUid, "myposts"), orderBy("createdAt", "desc"), limit(50)), s => { mine = snapOf(s); emitPosts(); }, bad);
+        onSnapshot(query(collection(db, "stories"), where("expiresAt", ">", Timestamp.now()), orderBy("expiresAt", "desc"), limit(30)), s => { stories = snapOf(s); emitPosts(); }, bad);
+        onSnapshot(collection(db, "users", myUid, "likes"), s => { likes = new Set(s.docs.map(d => d.id)); emitPosts(); }, bad);
+        onSnapshot(collection(db, "users", myUid, "saved"), s => { savedMap = {}; s.docs.forEach(d => savedMap[d.id] = d.data()); emitPosts(); }, bad);
+      }
+      const myDisplay = () => document.getElementById("profileName").textContent.trim().slice(0, 40);
+      const guard = async fn => { if (!navigator.onLine) throw new Error("You're offline. Try again when you're back online."); try { return await fn(); } catch (e) { throw new Error(explain(e)); } };
+      const MOMENTS = {
+        momentsReady: () => momentsOn,
+        canLoadMore: () => feedFull && feedLimit < 200,
+        loadMore() { if (feedLimit >= 200) return; feedLimit += 25; subFeed(); },
+        publish: ({ text, img, priv, story }) => guard(async () => {
+          const base = { authorId: myUid, authorName: myDisplay(), text: text.slice(0, story ? 200 : 500), imageURL: img, createdAt: serverTimestamp() };
+          if (story) await addLimited(collection(db, "stories"), { ...base, expiresAt: Timestamp.fromMillis(Date.now() + 864e5) });
+          else if (priv) await addLimited(collection(db, "users", myUid, "myposts"), { ...base, repostOf: "", likeCount: 0 });
+          else await addLimited(collection(db, "posts"), { ...base, repostOf: "", likeCount: 0 });
+        }),
+        repost: p => guard(() => addLimited(collection(db, "posts"), { authorId: myUid, authorName: myDisplay(), text: p.text.slice(0, 500), imageURL: p.img || "", repostOf: (p.repost || p.name || "").slice(0, 40), likeCount: 0, createdAt: serverTimestamp() })),
+        like: (id, want) => guard(async () => {
+          const b = writeBatch(db), l = doc(db, "users", myUid, "likes", id);
+          if (want) b.set(l, { at: serverTimestamp() }); else b.delete(l);
+          b.update(doc(db, "posts", id), { likeCount: increment(want ? 1 : -1) });
+          await b.commit();
+        }),
+        save: (p, want) => guard(async () => {
+          const r = doc(db, "users", myUid, "saved", p.id);
+          if (want) await setDoc(r, { authorName: p.name || "", text: p.text || "", imageURL: p.img || "", createdAt: Timestamp.fromMillis(p.at), repostOf: p.repost || "", likeCount: 0 });
+          else await deleteDoc(r);
+        }),
+        deletePost: p => guard(() => deleteDoc(p.priv ? doc(db, "users", myUid, "myposts", p.id) : doc(db, "posts", p.id))),
+        deleteStory: id => guard(() => deleteDoc(doc(db, "stories", id))),
+        report: (p, reason) => guard(async () => {
+          try { await setDoc(doc(db, "reports", p.id + "_" + myUid), { postId: p.id, authorId: p.by || "", reporterId: myUid, reason, status: "open", createdAt: serverTimestamp() }); }
+          catch (e) { throw new Error(e?.code === "permission-denied" ? "You already reported this post." : explain(e)); }
+        }),
+        comment: (id, text) => guard(() => addLimited(collection(db, "posts", id, "comments"), { authorId: myUid, authorName: myDisplay(), text: text.slice(0, 300), createdAt: serverTimestamp() })),
+        delComment: (pid, cid) => guard(() => deleteDoc(doc(db, "posts", pid, "comments", cid))),
+        watchComments(id) {
+          if (unsubCm) unsubCm();
+          unsubCm = onSnapshot(query(collection(db, "posts", id, "comments"), orderBy("createdAt"), limitToLast(50)), s => {
+            ccache[id] = s.docs.map(d => { const c = d.data({ serverTimestamps: "estimate" }); return { id: d.id, who: c.authorName, text: c.text, mine: c.authorId === myUid, by: c.authorId }; }).filter(c => !isB(c.by));
+            emitPosts();
+          }, e => alert(explain(e)));
+        }
+      };
+      const msgRef = (cid, mid) => doc(db, "conversations", cid, "messages", mid);
+      const CONNECT = {
+        earlier() { if (msgLimit >= 500) return; msgLimit += 50; this.sub(); },
+        hasEarlier: () => msgFull && msgLimit < 500,
+        watch(id) { msgLimit = 100; msgFull = false; watching = id; msgCache = []; this.sub(); },
+        sub() {
+          const id = watching; if (!id) return; if (unsubM) unsubM();
+          unsubM = onSnapshot(query(collection(db, "conversations", id, "messages"), orderBy("createdAt"), limitToLast(msgLimit)), snap => {
+            msgFull = snap.size >= msgLimit;
+            msgCache = snap.docs.map(d => ({ id: d.id, ...d.data({ serverTimestamps: "estimate" }) })); emitMsgs();
+          }, err => alert(explain(err)));
+        },
+        async markRead(id) {
+          const c = convs[id]; if (!c || !(c.lastFrom && c.lastFrom !== myUid && ms(c.lastAt) > ms(c.reads?.[myUid]))) return;
+          try { await updateDoc(doc(db, "conversations", id), { ["reads." + myUid]: serverTimestamp() }); } catch {}
+        },
+        async send({ id, text, replyText, imageURL }) {
+          if (!navigator.onLine) throw new Error("You're offline. Try again when you're back online.");
+          if (text.length > 2000) throw new Error("Messages can be up to 2000 characters.");
+          const batch = writeBatch(db), ref = doc(collection(db, "conversations", id, "messages")); ratePut(batch, "msg");
+          batch.set(ref, { from: myUid, text, createdAt: serverTimestamp(), replyText, imageURL, reactions: {}, edited: false, deleted: false });
+          batch.update(doc(db, "conversations", id), { lastAt: serverTimestamp(), lastFrom: myUid, lastText: (text || "Photo").slice(0, 80), ["reads." + myUid]: serverTimestamp() });
+          try { await batch.commit(); } catch (e) { throw new Error(explain(e)); }
+        },
+        async edit(cid, mid, text) { try { await updateDoc(msgRef(cid, mid), { text, edited: true }); } catch (e) { throw new Error(explain(e)); } },
+        async del(cid, mid) { try { await updateDoc(msgRef(cid, mid), { deleted: true, text: "", imageURL: "", reactions: {} }); } catch (e) { throw new Error(explain(e)); } },
+        async react(cid, mid, emoji) { try { await updateDoc(msgRef(cid, mid), { ["reactions." + myUid]: emoji ?? deleteField() }); } catch (e) { throw new Error(explain(e)); } },
+        async createChat(input, members) {
+          const clean = u => u.trim().replace(/^@/, "").toLowerCase(), group = members.length > 0;
+          const names = [...new Set((group ? members : [input]).map(clean).filter(Boolean))];
+          if (!names.length) throw new Error("Enter a username.");
+          if (group && input.trim().length < 2) throw new Error("Give the group a name.");
+          const me = myUid, mine = (await getDoc(doc(db, "users", me))).data() || {};
+          const infos = { [me]: { name: mine.displayName || "Me", username: mine.username || "" } }, uids = [];
+          for (const u of names) {
+            if (!USERNAME.test(u)) throw new Error("@" + u + " isn't a valid username.");
+            let ns; try { ns = await getDoc(doc(db, "usernames", u)); } catch (e) { throw new Error(explain(e)); }
+            if (!ns.exists()) throw new Error("No member has the username @" + u + ".");
+            const uid = ns.data().uid; if (uid === me) continue;
+            try { const dd = await getDoc(doc(db, "directory", uid)); if (dd.exists() && dd.data().dm === "nobody") throw new Error("@" + u + " doesn't accept new messages."); } catch (e) { if (e.message?.includes("accept new")) throw e; }
+            let nm = "@" + u; try { const us = await getDoc(doc(db, "users", uid)); if (us.exists()) nm = us.data().displayName; } catch {}
+            infos[uid] = { name: nm, username: u }; uids.push(uid);
+          }
+          if (!uids.length) throw new Error("Add at least one other member.");
+          let id;
+          if (!group) {
+            id = [me, uids[0]].sort().join("_");
+            try { if ((await getDoc(doc(db, "conversations", id))).exists()) return id; } catch {}
+          } else id = doc(collection(db, "conversations")).id;
+          try {
+            await setDoc(doc(db, "conversations", id), {
+              type: group ? "group" : "direct", name: group ? input.trim() : "", participants: [me, ...uids], participantsInfo: infos,
+              createdBy: me, createdAt: serverTimestamp(), lastAt: serverTimestamp(), lastFrom: "", lastText: "", reads: { [me]: serverTimestamp() }
+            });
+          } catch (e) { throw new Error(e?.code === "permission-denied" ? "You can't message this member. They may have blocked you or limited who can message them." : explain(e)); }
+          return id;
+        }
+      };
+      window.NOVA_API = {
+        ready: () => !!auth.currentUser && identityReady,
+        async saveProfile(next, oldUser) {
+          const uid = auth.currentUser.uid;
+          try {
+            await runTransaction(db, async tx => {
+              const ref = doc(db, "users", uid);
+              let oldRef = null, newRef = null, oldSnap = null;
+              if (next.user !== oldUser) {
+                newRef = doc(db, "usernames", next.user);
+                const n = await tx.get(newRef);
+                if (n.exists() && n.data().uid !== uid) throw new Error("That username is taken.");
+                if (oldUser) { oldRef = doc(db, "usernames", oldUser); oldSnap = await tx.get(oldRef); }
+              }
+              if (newRef) tx.set(newRef, { uid });
+              if (oldSnap?.exists() && oldSnap.data().uid === uid) tx.delete(oldRef);
+              tx.set(ref, { ...profileData(next), updatedAt: serverTimestamp() }, { merge: true });
+              if (next.vis === "private") tx.delete(doc(db, "directory", uid)); else tx.set(doc(db, "directory", uid), dirDoc(profileData(next)));
+            });
+          } catch (err) { throw new Error(err.message === "That username is taken." ? err.message : explain(err)); }
+        }
+      };
+      const { arrayUnion, arrayRemove } = fsSdk;
+      let circlesOn = false, pubC = [], mineC = [], membersCache = {}, cMsgs = {}, openC = null, unsubMem = null, chKey = null, unsubCh = null, prof = null;
+      const myProf = async () => prof || (prof = (await getDoc(doc(db, "users", myUid))).data() || {});
+      const memberDoc = async role => { const p = await myProf(); return { uid: myUid, name: (p.displayName || myDisplay()).slice(0, 40), username: p.username || "", role, joinedAt: serverTimestamp(), going: [] }; };
+      const emitCircles = coalesce(() => emitCirclesNow());
+      function emitCirclesNow() {
+        const map = new Map(); [...pubC, ...mineC].forEach(x => map.set(x.id, x.d));
+        const list = [...map].map(([id, d]) => {
+          const mem = membersCache[id] || [], mm = mem.find(m => m.uid === myUid);
+          return {
+            id, name: d.name, desc: d.desc, priv: d.priv, joined: d.memberIds.includes(myUid), count: d.memberIds.length,
+            me: d.ownerId === myUid ? "owner" : (mm?.role || "member"),
+            members: mem.filter(m => m.uid !== myUid).map(m => ({ name: m.name || "@" + m.username, role: m.role, uid: m.uid })),
+            channels: (d.channels || []).map(h => ({ id: h.id, name: h.name, msgs: cMsgs[id + "/" + h.id] || [] })),
+            ann: d.ann || [], events: (d.events || []).map(ev => ({ ...ev, going: (mm?.going || []).includes(ev.id) }))
+          };
+        }).sort((a, b) => a.name.localeCompare(b.name));
+        window.dispatchEvent(new CustomEvent("nova-circles", { detail: list }));
+      }
+      function startCircles() {
+        if (circlesOn) return; circlesOn = true;
+        const snap = s => s.docs.map(d => ({ id: d.id, d: d.data() })), bad = e => alert(explain(e));
+        onSnapshot(query(collection(db, "circles"), where("priv", "==", false), limit(50)), s => { pubC = snap(s); emitCircles(); }, bad);
+        onSnapshot(query(collection(db, "circles"), where("memberIds", "array-contains", myUid)), s => { mineC = snap(s); emitCircles(); }, bad);
+      }
+      const cRef = id => doc(db, "circles", id), mRef = (id, u) => doc(db, "circles", id, "members", u);
+      const CIRCLES = {
+        circlesReady: () => circlesOn,
+        openCircle(id) {
+          if (openC === id) return; openC = id; if (unsubMem) unsubMem();
+          unsubMem = onSnapshot(collection(db, "circles", id, "members"), s => { membersCache[id] = s.docs.map(d => d.data()); emitCircles(); }, () => {});
+        },
+        watchChannel(cid, hid) {
+          const k = cid + "/" + hid; if (chKey === k) return; chKey = k; if (unsubCh) unsubCh();
+          unsubCh = onSnapshot(query(collection(db, "circles", cid, "channels", hid, "messages"), orderBy("createdAt"), limitToLast(80)), s => {
+            cMsgs[k] = s.docs.map(d => { const m = d.data({ serverTimestamps: "estimate" }); return { id: d.id, who: m.from === myUid ? "me" : m.name, text: m.text, by: m.from }; }).filter(x => !isB(x.by)); emitCircles();
+          }, () => {});
+        },
+        createCircle: ({ name, desc, priv }) => guard(async () => {
+          const id = doc(collection(db, "circles")).id, b = writeBatch(db);
+          b.set(cRef(id), { name: name.slice(0, 40), desc: desc.slice(0, 160), priv, ownerId: myUid, memberIds: [myUid], channels: [{ id: "general", name: "general" }], ann: [], events: [], createdAt: serverTimestamp() });
+          b.set(mRef(id, myUid), await memberDoc("owner"));
+          await b.commit(); return id;
+        }),
+        join: c => guard(async () => {
+          const b = writeBatch(db); b.set(mRef(c.id, myUid), await memberDoc("member")); b.update(cRef(c.id), { memberIds: arrayUnion(myUid) }); await b.commit();
+        }),
+        leave: c => guard(async () => {
+          const b = writeBatch(db); b.delete(mRef(c.id, myUid)); b.update(cRef(c.id), { memberIds: arrayRemove(myUid) }); await b.commit();
+        }),
+        addMember: (c, input) => guard(async () => {
+          const u = input.trim().replace(/^@/, "").toLowerCase(); if (!USERNAME.test(u)) throw new Error("That isn't a valid username.");
+          const ns = await getDoc(doc(db, "usernames", u)); if (!ns.exists()) throw new Error("No member has the username @" + u + ".");
+          const uid = ns.data().uid; if ((membersCache[c.id] || []).some(m => m.uid === uid)) throw new Error("@" + u + " is already a member.");
+          let nm = "@" + u; try { const us = await getDoc(doc(db, "users", uid)); if (us.exists()) nm = us.data().displayName; } catch {}
+          const b = writeBatch(db);
+          b.set(mRef(c.id, uid), { uid, name: nm, username: u, role: "member", joinedAt: serverTimestamp(), going: [] });
+          b.update(cRef(c.id), { memberIds: arrayUnion(uid) }); await b.commit();
+        }),
+        removeMember: (cid, uid) => guard(async () => {
+          const b = writeBatch(db); b.delete(mRef(cid, uid)); b.update(cRef(cid), { memberIds: arrayRemove(uid) }); await b.commit();
+        }),
+        setRole: (cid, uid, role) => guard(() => updateDoc(mRef(cid, uid), { role })),
+        rsvp: (cid, eid, want) => guard(() => updateDoc(mRef(cid, myUid), { going: want ? arrayUnion(eid) : arrayRemove(eid) })),
+        patchCircle: (id, fields) => guard(() => updateDoc(cRef(id), fields)),
+        addChannel: (c, name) => guard(() => updateDoc(cRef(c.id), { channels: [...c.channels.map(({ id, name }) => ({ id, name })), { id: name, name }] })),
+        sendMsg: (cid, hid, text) => guard(async () => {
+          const p = await myProf();
+          await addLimited(collection(db, "circles", cid, "channels", hid, "messages"), { from: myUid, name: (p.displayName || myDisplay()).slice(0, 40), text: text.slice(0, 500), createdAt: serverTimestamp() });
+        }),
+        delMsg: (cid, hid, mid) => guard(() => deleteDoc(doc(db, "circles", cid, "channels", hid, "messages", mid))),
+        deleteCircle: c => guard(async () => {
+          const b = writeBatch(db);
+          (membersCache[c.id] || []).filter(m => m.uid !== myUid).slice(0, 400).forEach(m => b.delete(mRef(c.id, m.uid)));
+          b.delete(mRef(c.id, myUid)); b.delete(cRef(c.id)); await b.commit();
+        })
+      };
+      const { getDocs } = fsSdk;
+      let discoverOn = false;
+      function startDiscover() {
+        if (discoverOn) return; discoverOn = true;
+        onSnapshot(collection(db, "users", myUid, "following"), s => window.dispatchEvent(new CustomEvent("nova-following", { detail: s.docs.map(d => d.data().username) })), () => {});
+      }
+      const dirPerson = x => ({ uid: x.uid, n: x.displayName, u: x.username, t: x.interests || [], real: true });
+      const DISCOVER = {
+        discoverReady: () => discoverOn,
+        searchPeople: (q, tag) => guard(async () => {
+          const t = tag ? tag.slice(0, 12) : (tok(q.replace(/^@/, ""))[0] || "").slice(0, 12);
+          if (t.length < 2) return [];
+          const s = await getDocs(query(collection(db, "directory"), where("keys", "array-contains", t), limit(20)));
+          return s.docs.map(d => d.data()).filter(x => x.uid !== myUid && !isB(x.uid)).map(dirPerson);
+        }),
+        suggestPeople: ints => guard(async () => {
+          const out = new Map(), add = s => s.docs.forEach(d => { const x = d.data(); if (x.uid !== myUid && !isB(x.uid)) out.set(x.uid, dirPerson(x)); });
+          if (ints.length) add(await getDocs(query(collection(db, "directory"), where("keys", "array-contains", ints[0].slice(0, 12)), limit(12))));
+          const L = "abcdefghijklmnopqrstuvwxyz"[Math.floor(Math.random() * 26)];
+          add(await getDocs(query(collection(db, "directory"), where("username", ">=", L), limit(12))));
+          if (out.size < 6) add(await getDocs(query(collection(db, "directory"), where("username", ">=", "a"), limit(12))));
+          return [...out.values()];
+        }),
+        follow: (p, want) => guard(async () => {
+          const r = doc(db, "users", myUid, "following", p.uid);
+          if (want) await setDoc(r, { username: p.u, at: serverTimestamp() }); else await deleteDoc(r);
+        })
+      };
+      const SAFETY = {
+        block: ({ uid, u, name }) => guard(() => setDoc(doc(db, "users", myUid, "blocks", uid), { username: u || "", name: name || "", at: serverTimestamp() })),
+        unblock: uid => guard(() => deleteDoc(doc(db, "users", myUid, "blocks", uid))),
+        reportDialog: p => new Promise(res => {
+          let done = false; const fin = v => { if (!done) { done = true; res(v); } };
+          const close = modalBox("Report this post", (m, close) => {
+            const sel = document.createElement("select");
+            [["spam", "Spam"], ["harassment", "Harassment or bullying"], ["inappropriate", "Inappropriate content"], ["other", "Something else"]].forEach(([v, t]) => { const o = document.createElement("option"); o.value = v; o.textContent = t; sel.append(o); });
+            const go = document.createElement("button"); go.className = "primary-btn"; go.textContent = "Report and hide";
+            go.onclick = async () => { go.disabled = true; try { await window.NOVA_API.report(p, sel.value); alert("Reported. Thank you."); fin(true); close(); } catch (e) { alert(e.message); go.disabled = false; } };
+            m.append(sel, go);
+          }, () => fin(false));
+        })
+      };
+      function modalBox(title, fill, onClose) {
+        const d = document.createElement("div"); d.className = "modal-backdrop open";
+        const m = document.createElement("div"); m.className = "modal"; m.style.cssText = "max-height:80vh;overflow:auto";
+        const h = document.createElement("h3"); h.textContent = title; m.append(h); d.append(m);
+        const close = () => { d.remove(); onClose && onClose(); };
+        d.addEventListener("click", e => { if (e.target === d) close(); });
+        fill(m, close);
+        const x = document.createElement("button"); x.textContent = "Close"; x.className = "secondary-btn"; x.onclick = close; m.append(x);
+        document.body.append(d); return close;
+      }
+      const para = t => { const p = document.createElement("p"); p.className = "chat-empty"; p.textContent = t; return p; };
+      let errCount = 0;
+      const logError = (msg, src) => {
+        if (!auth.currentUser || errCount >= 5 || !msg || msg === "Script error.") return; errCount++;
+        let h = 5381; const key = msg + "|" + src + "|1.0.0"; for (let i = 0; i < key.length; i++) h = ((h << 5) + h + key.charCodeAt(i)) >>> 0;
+        setDoc(doc(db, "errors", h.toString(16)), { msg: String(msg).slice(0, 300), src: String(src || "").slice(0, 200), ver: "1.0.0", ua: navigator.userAgent.slice(0, 120), uid: auth.currentUser.uid, at: serverTimestamp() }).catch(() => {});
+      };
+      window.addEventListener("error", e => logError(e.message, (e.filename || "").split("/").pop() + ":" + e.lineno));
+      window.addEventListener("unhandledrejection", e => { const r = e.reason; if (String(r?.code || "").startsWith("permission") || String(r?.code || "").startsWith("unavailable")) return; logError(r?.message || String(r), "promise"); });
+      function startSafety() {
+        onSnapshot(collection(db, "users", myUid, "blocks"), s => {
+          blocksMap = new Map(s.docs.map(d => [d.id, d.data()])); emitConvs(); emitPosts(); emitCircles();
+        }, () => {});
+        getDoc(doc(db, "admins", myUid)).then(a => { if (a.exists()) { isAdmin = true; addModRow(); addErrRow(); } }).catch(() => {});
+      }
+      Object.assign(window.NOVA_API, CONNECT, MOMENTS, CIRCLES, DISCOVER, SAFETY, { connectReady: () => connectOn });
+      // Account management rows in Settings
+      const list = document.querySelector(".settings-list");
+      const row = (title, text, label, fn) => {
+        const r = document.createElement("div"); r.className = "setting-row";
+        r.innerHTML = '<div class="circle-icon"><svg><use href="#i-user"/></svg></div><div><strong></strong><span></span></div>';
+        r.querySelector("strong").textContent = title; r.querySelector("span").textContent = text;
+        const b = document.createElement("button"); b.textContent = label; b.onclick = fn; r.append(b); list.append(r);
+      };
+      row("Sign out", "Leave your NOVA account on this device.", "Sign out", () => authSdk.signOut(auth));
+      row("Reset password", "Send a password reset email to your account.", "Send email", async () => {
+        try { await authSdk.sendPasswordResetEmail(auth, auth.currentUser.email); alert("Password reset email sent."); } catch (e) { alert(e.message); }
+      });
+      row("Delete account", "Permanently delete your NOVA profile and username.", "Delete", async () => {
+        if (!auth.currentUser || !confirm("Delete your account permanently? Your profile, username, posts, stories, saved items, follows and blocks will be removed. Messages already sent may remain for other people. This can't be undone.")) return;
+        const uid = auth.currentUser.uid;
+        try {
+          const wipe = async qy => { const r = await getDocs(qy); await Promise.all(r.docs.map(d => deleteDoc(d.ref))); };
+          await wipe(query(collection(db, "posts"), where("authorId", "==", uid), limit(300)));
+          await wipe(query(collection(db, "stories"), where("authorId", "==", uid), limit(100)));
+          for (const sub of ["myposts", "saved", "likes", "following", "blocks"]) await wipe(query(collection(db, "users", uid, sub), limit(300)));
+          const snap = await getDoc(doc(db, "users", uid));
+          if (snap.exists()) { await deleteDoc(doc(db, "directory", uid)); await deleteDoc(doc(db, "usernames", snap.data().username)); await deleteDoc(doc(db, "users", uid)); }
+          await authSdk.deleteUser(auth.currentUser);
+          Object.keys(localStorage).filter(k => k.startsWith("nova-")).forEach(k => localStorage.removeItem(k));
+          location.reload();
+        } catch (e) { alert(e.code === "auth/requires-recent-login" ? "For safety, sign out, sign in again, then retry." : explain(e)); }
+      });
+      row("Export account data", "Download your profile, posts and settings from your account as JSON. Messages aren't included.", "Export", async () => {
+        try {
+          const uid = auth.currentUser.uid, out = { exportedAt: new Date().toISOString() };
+          const strip = d => JSON.parse(JSON.stringify(d.data(), (k, v) => (v && typeof v === "object" && typeof v.toDate === "function") ? v.toDate().toISOString() : v));
+          const prof = await getDoc(doc(db, "users", uid)); out.profile = prof.exists() ? strip(prof) : null;
+          out.posts = (await getDocs(query(collection(db, "posts"), where("authorId", "==", uid), limit(500)))).docs.map(strip);
+          for (const sub of ["myposts", "saved", "following", "blocks"]) out[sub] = (await getDocs(query(collection(db, "users", uid, sub), limit(500)))).docs.map(strip);
+          const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(out, null, 2)], { type: "application/json" }));
+          a.download = "nova-account-data.json"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); alert("Exported nova-account-data.json");
+        } catch (e) { alert(explain(e)); }
+      });
+      // ---- Safety settings ----
+      row("Blocked users", "Blocked people can't message you, and you won't see their content.", "Manage", () => modalBox("Blocked users", (m) => {
+        if (!blocksMap.size) m.append(para("You haven't blocked anyone."));
+        blocksMap.forEach((b, uid) => {
+          const r = document.createElement("p"); r.className = "comment"; r.textContent = (b.name || "Member") + (b.username ? " (@" + b.username + ")" : "") + " ";
+          const u = document.createElement("button"); u.className = "post-action"; u.textContent = "Unblock";
+          u.onclick = async () => { try { await window.NOVA_API.unblock(uid); r.remove(); } catch (e) { alert(e.message); } };
+          r.append(u); m.append(r);
+        });
+      }));
+      row("Who can message me", "Applies to new chats. Existing chats stay as they are.", "Change", () => modalBox("Who can message me", (m, close) => {
+        const sel = document.createElement("select");
+        [["everyone", "Everyone"], ["following", "Only people I follow"], ["nobody", "Nobody"]].forEach(([v, t]) => { const o = document.createElement("option"); o.value = v; o.textContent = t; sel.append(o); });
+        sel.value = msgPref;
+        const go = document.createElement("button"); go.className = "primary-btn"; go.textContent = "Save";
+        go.onclick = async () => {
+          try {
+            await updateDoc(doc(db, "users", auth.currentUser.uid), { "privacy.messages": sel.value });
+            msgPref = sel.value; try { await updateDoc(doc(db, "directory", auth.currentUser.uid), { dm: msgPref }); } catch {}
+            alert("Saved."); close();
+          } catch (e) { alert(explain(e)); }
+        };
+        m.append(sel, go);
+      }));
+      function addErrRow() {
+        row("Error log", "Recent app errors reported by members' devices.", "Open", () => modalBox("Error log", async (m) => {
+          const list = document.createElement("div"); list.append(para("Loading...")); m.append(list);
+          try {
+            const s = await getDocs(query(collection(db, "errors"), orderBy("at", "desc"), limit(30)));
+            list.replaceChildren(); if (s.empty) list.append(para("No errors logged."));
+            s.docs.forEach(d => { const e = d.data(); const p = document.createElement("p"); p.className = "comment"; p.textContent = (e.at?.toDate ? e.at.toDate().toLocaleString() : "") + " v" + e.ver + ": " + e.msg + " (" + e.src + ") " + e.ua; list.append(p); });
+          } catch (e) { list.replaceChildren(para(explain(e))); }
+        }));
+      }
+      function addModRow() {
+        row("Moderation center", "Review reported posts.", "Open", () => modalBox("Reported posts", async (m) => {
+          const list = document.createElement("div"); list.append(para("Loading...")); m.append(list);
+          try {
+            const s = await getDocs(query(collection(db, "reports"), where("status", "==", "open"), limit(30)));
+            list.replaceChildren();
+            if (s.empty) list.append(para("No open reports."));
+            for (const d of s.docs) {
+              const r = d.data(); let text = "(post already removed)";
+              try { const ps = await getDoc(doc(db, "posts", r.postId)); if (ps.exists()) text = ps.data().authorName + ": " + ps.data().text; } catch {}
+              const box = document.createElement("div"); box.className = "card"; box.style.padding = "10px"; box.style.marginBottom = "8px";
+              const t = document.createElement("p"); t.textContent = "[" + r.reason + "] " + text; box.append(t);
+              const act = (label, remove) => {
+                const b = document.createElement("button"); b.className = "post-action"; b.textContent = label;
+                b.onclick = async () => {
+                  try {
+                    const bt = writeBatch(db);
+                    if (remove) bt.delete(doc(db, "posts", r.postId));
+                    bt.update(d.ref, { status: "resolved", action: remove ? "removed" : "dismissed", resolvedBy: myUid });
+                    await bt.commit(); box.remove();
+                  } catch (e) { alert(explain(e)); }
+                };
+                return b;
+              };
+              box.append(act("Remove post", true), act("Dismiss", false)); list.append(box);
+            }
+          } catch (e) { list.replaceChildren(para(explain(e))); }
+        }));
+      }
+
+      const skip = document.createElement("button");
+      skip.type = "button"; skip.className = "secondary-btn"; skip.textContent = "Continue in local preview";
+      skip.style.marginTop = "10px"; skip.onclick = () => screen.classList.remove("visible");
+      if (DEV) form.after(skip);
+      screen.classList.add("visible");
+
+      authSdk.onAuthStateChanged(auth, async user => {
+        if (user) {
+          screen.classList.remove("visible");
+          loadIdentity(user);
+          const displayName = user.displayName || user.email?.split("@")[0] || "NOVA Member";
+          // Keep a locally edited profile; Firestore profiles arrive in v1.0.0. Never show the email as a public handle.
+          if (!localStorage.getItem("nova-profile")) {
+            document.getElementById("profileName").textContent = displayName;
+            document.querySelector(".user-mini-info strong").textContent = displayName;
+            document.getElementById("profileHandle").textContent = "@" + (user.email || "member").split("@")[0].toLowerCase().replace(/[^a-z0-9._]/g, "");
+          }
+          if (!user.emailVerified) {
+            setMessage("Please verify your email address. Check your inbox for the verification link.", "success");
+          }
+        } else {
+          if (window.NOVA_API?.connectReady?.()) { try { await fsSdk.terminate(db); await fsSdk.clearIndexedDbPersistence(db); } catch {} location.reload(); return; }
+          screen.classList.add("visible");
+        }
+      });
+
+      form.addEventListener("submit", async event => {
+        event.preventDefault();
+        const email = emailInput.value.trim();
+        const password = passwordInput.value;
+        submit.disabled = true;
+        submit.textContent = "Please wait...";
+        setMessage("");
+        try {
+          if (mode === "register") {
+            const displayName = nameInput.value.trim();
+            if (displayName.length < 2) throw new Error("Please enter a display name with at least 2 characters.");
+            if (!document.getElementById("authConsent").checked) throw new Error("Please confirm you are 13 or older and agree to the Terms and Privacy Policy.");
+            const result = await firebaseFns.createUserWithEmailAndPassword(auth, email, password);
+            await firebaseFns.updateProfile(result.user, { displayName });
+            await firebaseFns.sendEmailVerification(result.user);
+            setMessage("Account created. A verification email has been sent.", "success");
+          } else {
+            await firebaseFns.signInWithEmailAndPassword(auth, email, password);
+          }
+        } catch (error) {
+          const messages = {
+            "auth/email-already-in-use": "An account already exists with this email.",
+            "auth/invalid-email": "Please enter a valid email address.",
+            "auth/weak-password": "Choose a stronger password with at least 6 characters.",
+            "auth/invalid-credential": "Email or password is incorrect.",
+            "auth/too-many-requests": "Too many attempts. Please wait and try again.",
+            "auth/network-request-failed": "Network error. Check your internet connection."
+          };
+          setMessage(messages[error.code] || error.message || "Something went wrong. Please try again.", "error");
+        } finally {
+          submit.disabled = false;
+          submit.textContent = mode === "register" ? "Create account" : "Sign in";
+        }
+      });
+
+      forgot.addEventListener("click", async () => {
+        const email = emailInput.value.trim();
+        if (!email) return setMessage("Enter your email address first.", "error");
+        try {
+          await firebaseFns.sendPasswordResetEmail(auth, email);
+          setMessage("If an account exists for that address, a password reset email has been sent.", "success");
+        } catch (error) {
+          setMessage(error.code === "auth/invalid-email" ? "Please enter a valid email address." : "Unable to send the reset email. Please try again.", "error");
+        }
+      });
+    } catch (error) {
+      console.error("NOVA Firebase initialization failed:", error);
+      screen.classList.add("visible");
+      setMessage("Firebase could not initialize. Check your configuration and internet connection.", "error");
+    }
+  }
+
+  // Preview mode intentionally remains available until Firebase is configured.
+</script>
+
+</body>
+</html>
